@@ -156,6 +156,49 @@ svg{width:100%;height:auto;display:block}
 .callout h3{font-size:15px;margin-bottom:6px}
 .callout p{font-size:14px;color:#6B4A22}
 
+/* checklist & deroule */
+.cl{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  overflow:hidden;box-shadow:var(--shadow)}
+.item{display:flex;gap:15px;padding:16px 20px;border-bottom:1px solid var(--line);
+  transition:background .12s}
+.item:last-child{border-bottom:none}
+.item.click{cursor:pointer}
+.item.click:hover{background:#FDFBF8}
+.item.on{background:var(--green-soft)}
+.box{flex:0 0 22px;width:22px;height:22px;border:2px solid #C9BEB0;border-radius:6px;
+  margin-top:2px;display:flex;align-items:center;justify-content:center;transition:.12s}
+.item.on .box{background:var(--green);border-color:var(--green)}
+.box svg{opacity:0;width:13px;height:13px}
+.item.on .box svg{opacity:1}
+.item .t{font-weight:600;font-size:15px}
+.item.on .t{color:var(--green)}
+.item .w{font-size:13.5px;color:var(--ink-2);margin-top:3px}
+.minihead{font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-2);
+  margin-bottom:12px;font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.sbox{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:20px 22px;box-shadow:var(--shadow)}
+.sbox .num{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;
+  border-radius:50%;background:var(--ink);color:#fff;font-size:12px;font-weight:700}
+.sbox h3{font-size:15.5px;margin:10px 0 6px}
+.sbox p{font-size:13.5px;color:var(--ink-2)}
+.loi{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+@media(max-width:700px){.loi{grid-template-columns:1fr}}
+.lbox{border-radius:var(--r);padding:20px 22px;border:1px solid var(--line)}
+.lbox.ko{background:var(--red-soft);border-color:#EFCFC7}
+.lbox.ok{background:var(--green-soft);border-color:#CFE2D6}
+.lbox h3{font-size:15px;margin-bottom:10px}
+.lbox.ko h3{color:var(--red)}
+.lbox.ok h3{color:var(--green)}
+.lbox ul{margin:0;padding-left:18px;font-size:14px;color:var(--ink-2)}
+.lbox li{margin-bottom:5px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:20px}
+.rule{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:20px 22px;box-shadow:var(--shadow)}
+.rule .n{font-size:26px;font-weight:600;letter-spacing:-.02em}
+.rule h3{font-size:14.5px;margin:6px 0 6px}
+.rule p{font-size:13.5px;color:var(--ink-2)}
+
 footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-2)}
 </style>
 </head>
@@ -245,18 +288,20 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
           une bouteille à 9 €. Aucun site n'atteint ce niveau. Chaque euro investi vous en coûterait.</p>
       </div>
       <div class="dcard ok">
-        <h3>Si vous proposez un carton de 6</h3>
+        <h3>Si vous proposez un lot de 6 bouteilles</h3>
         <div class="big">0,65 %</div>
-        <p>À 51 € le carton, il suffit que 6 visiteurs sur 1 000 commandent. C'est un niveau
-          courant, et le volet vin devient alors nettement rentable.</p>
+        <p>À 51 € le lot, il suffit que 6 visiteurs sur 1 000 commandent. C'est un niveau courant,
+          et le volet vin devient alors nettement rentable.</p>
       </div>
     </div>
     <div class="callout">
-      <h3>Concrètement</h3>
-      <p>Créer une référence « carton de 6 bouteilles » sur votre boutique prend moins d'une heure,
-        et c'est ce qui rend toute la partie vin possible. Sans elle, nous préférons ne pas lancer
-        les mots-clés vin plutôt que de dépenser votre budget sans retour. Pensez aussi au coût
-        d'expédition : le vin est lourd, c'est lui qui mange la marge.</p>
+      <h3>Concrètement, de quoi s'agit-il</h3>
+      <p>D'une nouvelle fiche produit sur votre boutique, qui vend vos vins existants par six en
+        une seule commande, par exemple 51 € le lot au lieu de 54 € à l'unité. Rien de nouveau à
+        produire, c'est le même vin dans un autre conditionnement de vente. Pourquoi c'est
+        indispensable : une commande à 9 € ne peut pas rembourser les clics publicitaires qui l'ont
+        amenée, une commande à 51 € oui. Pensez aussi au coût d'expédition, le vin est lourd, et
+        c'est lui qui mange la marge.</p>
     </div>
   </div>
 </section>
@@ -355,6 +400,118 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
   </div>
 </section>
 
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span class="step">4</span>Ce qu'il nous faut de votre côté</h2>
+      <p>L'essentiel est derrière nous. Il reste cinq points, dont quatre bloquent le démarrage.
+        Cochez au fur et à mesure, vos réponses sont enregistrées dans ce navigateur.</p>
+    </div>
+
+    <div class="minihead">Déjà réglé</div>
+    <div class="cl" id="done" style="margin-bottom:34px"></div>
+
+    <div class="minihead">Ce qu'il reste</div>
+    <div class="cl" id="todo"></div>
+
+    <div class="bar" style="margin-top:20px">
+      <button class="btn primary" id="expplan">Exporter le récapitulatif</button>
+      <button class="btn" id="copyplan">Copier pour un mail</button>
+      <span class="spacer"></span>
+      <span class="saved" id="saved2">Enregistré</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span class="step">5</span>Ce qui se passe ensuite</h2>
+      <p>Le compte à rebours démarre le jour où nous avons les éléments ci-dessus. Avant, nous ne
+        pouvons pas avancer.</p>
+    </div>
+    <div class="steps">
+      <div class="sbox">
+        <span class="num">1</span>
+        <h3>Semaine 1</h3>
+        <p>Nous finalisons le compte publicitaire, vérifions que le montant de chaque commande
+          remonte bien, construisons les campagnes, rédigeons les annonces et branchons chacune
+          sur la bonne page de votre boutique.</p>
+      </div>
+      <div class="sbox">
+        <span class="num">2</span>
+        <h3>Semaine 2</h3>
+        <p>Revue finale ensemble : nous vous présentons les campagnes avant qu'elles ne tournent,
+          vous validez, et nous mettons en ligne à budget maîtrisé.</p>
+      </div>
+      <div class="sbox">
+        <span class="num">3</span>
+        <h3>À partir du mois 2</h3>
+        <p>Montée en puissance. Chaque hausse de budget est justifiée par un résultat déjà
+          constaté, jamais par une intuition.</p>
+      </div>
+    </div>
+
+    <div class="sec-head" style="margin:40px 0 0">
+      <h3 style="font-size:19px">Ce que la loi nous autorise à dire</h3>
+      <p>La publicité pour l'alcool est très encadrée en France. Nos annonces seront donc
+        factuelles, parfois plus sèches que ce que vous imaginez. Ce n'est pas un choix éditorial,
+        et la règle s'applique aussi à vos concurrents.</p>
+    </div>
+    <div class="loi">
+      <div class="lbox ko">
+        <h3>Interdit dans une annonce</h3>
+        <ul>
+          <li>Évoquer le plaisir, la convivialité, la fête</li>
+          <li>Montrer ou suggérer une personne qui consomme</li>
+          <li>Associer le produit à la réussite ou à la séduction</li>
+          <li>Citer vos avis clients, même excellents</li>
+        </ul>
+      </div>
+      <div class="lbox ok">
+        <h3>Autorisé</h3>
+        <ul>
+          <li>L'origine, le terroir, le domaine, le cépage</li>
+          <li>Le mode d'élaboration et le vieillissement</li>
+          <li>Le degré, le millésime, l'âge</li>
+          <li>Les récompenses obtenues</li>
+          <li>Le prix et la livraison offerte dès 90 €</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sec-head" style="margin:40px 0 0">
+      <h3 style="font-size:19px">Nos trois règles de pilotage</h3>
+      <p>Fixées à l'avance, pour que les décisions ne dépendent pas d'une mauvaise semaine.</p>
+    </div>
+    <div class="rules">
+      <div class="rule">
+        <div class="n">2,22 €</div>
+        <h3>Le seuil de rentabilité</h3>
+        <p>En dessous de 2,22 € encaissés pour 1 € dépensé, la campagne vous coûte de l'argent.
+          Nous ne montons le budget qu'au-dessus, et après deux semaines confirmées.</p>
+      </div>
+      <div class="rule">
+        <div class="n">40 € / 23 €</div>
+        <h3>Le point de coupe</h3>
+        <p>Un mot-clé qui a dépensé 40 € sur l'armagnac, ou 23 € sur le vin, sans générer une
+          seule vente est mis en pause. C'est ce que rapporte une commande moyenne.</p>
+      </div>
+      <div class="rule">
+        <div class="n">0</div>
+        <h3>Surprise sur la facture</h3>
+        <p>Le budget quotidien est un plafond que Google ne dépasse pas. Aucune hausse n'est
+          déclenchée sans votre accord écrit, même si les résultats sont bons.</p>
+      </div>
+    </div>
+    <div class="callout">
+      <h3>Les trois chiffres que vous recevrez</h3>
+      <p>Combien a été dépensé, combien de commandes en sont venues, et combien d'euros vous avez
+        encaissés pour chaque euro investi. Rien d'autre. Le reste est notre travail.</p>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     Flying For You · Les volumes de recherche proviennent de l'outil de planification Google, à
@@ -442,7 +599,7 @@ const DATA = [
   ["première grive tariquet","vin",5400,0.17,"Cherche une marque précise","no","C'est leur moelleux. Même raison : vous n'en vendez pas."],
   ["vin blanc demi sec","vin",720,0.22,"Compare avant d'acheter","no","Vous ne vendez pas de demi-sec."],
   ["cote de gascogne moelleux","vin",390,0.14,"Se renseigne","no","Même raison."],
-  ["acheter du vin","vin",40500,0.74,"Veut acheter","no","74 centimes le clic pour une bouteille à 9 €. Rentabilité impossible, même en carton."],
+  ["acheter du vin","vin",40500,0.74,"Veut acheter","no","74 centimes le clic pour une bouteille à 9 €. Rentabilité impossible, même en lot de 6."],
   ["vins","vin",8100,0.80,"Compare avant d'acheter","no","Même raison, et beaucoup trop large."],
   ["achat vin","vin",1300,0.66,"Veut acheter","no","Même raison."],
   ["vin rouge","vin",12100,0.58,"Se renseigne","no","Vous n'en vendez pas."],
@@ -602,7 +759,7 @@ const PRESETS = {
   arm:{bud:35, cpc:0.62, cvr:1.6, aov:88, mrg:45,
        hint:"Montant moyen d'une commande. La livraison offerte dès 90 € pousse vers deux bouteilles."},
   vin:{bud:15, cpc:0.18, cvr:1.0, aov:51, mrg:45,
-       hint:"Un carton de 6 bouteilles. À 9 € la bouteille seule, la campagne ne peut pas être rentable."}
+       hint:"Un lot de 6 bouteilles. À 9 € la bouteille seule, la campagne ne peut pas être rentable."}
 };
 const RAMP = {bud:[1,1.15,1.40,1.70,2.10,2.50], cpc:[1.05,1.02,1.00,0.97,0.94,0.91],
               cvr:[0.55,0.70,0.90,1.10,1.25,1.40], aov:[0.90,0.93,0.97,1.02,1.07,1.14]};
@@ -720,6 +877,75 @@ document.getElementById("usecpc").addEventListener("click", e => {
 });
 
 load(); render(); applyPreset("arm");
+
+/* ---------------- checklist ---------------- */
+const DONE = [
+  ["Les comptes Google créés",
+   "Créés par nos soins sur une adresse dédiée, pour vous éviter de payer une adresse email sur votre domaine. Vous en restez propriétaire."],
+  ["Les outils de mesure installés sur la boutique",
+   "Il nous reste à vérifier qu'ils remontent bien le montant de chaque commande, et pas seulement le nombre de ventes."],
+  ["Le catalogue de nouveau disponible",
+   "Les 13 produits sont achetables. C'était un prérequis : une annonce qui mène à un produit épuisé est du budget perdu."],
+  ["La page des millésimes par année en ligne",
+   "De 1941 à 2016. C'est la page d'arrivée la plus importante du dispositif, et elle existe déjà."]
+];
+const TODO = [
+  ["Une carte bancaire pour finaliser le compte publicitaire",
+   "C'est le seul point qui empêche d'ouvrir le compte aujourd'hui. Google prélèvera le budget directement dessus, dans la limite du plafond quotidien convenu.", true],
+  ["Un lot de 6 bouteilles vendu comme un seul produit",
+   "Une nouvelle fiche sur votre boutique qui vend vos vins existants par six, par exemple 51 € le lot. Rien de nouveau à produire. C'est ce qui rend la partie vin rentable, comme le montre la section 2.", true],
+  ["La liste de mots-clés tranchée",
+   "Section 1 de cette page : vous gardez, vous écartez, vous ajoutez. C'est ce qui déclenche la construction des campagnes.", true],
+  ["Le budget que vous acceptez d'engager sur trois mois",
+   "Les deux premiers mois sont un investissement, pas un retour. Mieux vaut fixer l'enveloppe maintenant que l'arbitrer sous pression au premier relevé.", true],
+  ["Vos photos produit en haute définition",
+   "Elles servent aux annonces. Les visuels actuels du site ne suffisent pas toujours une fois recadrés aux formats imposés par Google.", false]
+];
+
+const KEY2 = "vinifera_checklist_v1";
+let cstate = TODO.map(() => false);
+try {
+  const s = JSON.parse(localStorage.getItem(KEY2) || "null");
+  if (s && Array.isArray(s)) s.forEach((v,i) => { if (i < cstate.length) cstate[i] = !!v; });
+} catch(e) {}
+
+const CHECK = '<svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+let ctimer;
+function csave(){
+  try{
+    localStorage.setItem(KEY2, JSON.stringify(cstate));
+    const el = document.getElementById("saved2");
+    el.classList.add("on"); clearTimeout(ctimer);
+    ctimer = setTimeout(()=>el.classList.remove("on"), 1400);
+  }catch(e){}
+}
+function cdraw(){
+  document.getElementById("done").innerHTML = DONE.map(d => `
+    <div class="item on"><div class="box">${CHECK}</div>
+      <div><div class="t">${d[0]}</div><div class="w">${d[1]}</div></div></div>`).join("");
+  document.getElementById("todo").innerHTML = TODO.map((d,i) => `
+    <div class="item click ${cstate[i]?"on":""}" data-c="${i}"><div class="box">${CHECK}</div>
+      <div><div class="t">${d[0]}</div><div class="w">${d[2]&&!cstate[i]?"<b>Bloquant.</b> ":""}${d[1]}</div></div></div>`).join("");
+}
+document.getElementById("todo").addEventListener("click", e => {
+  const el = e.target.closest("[data-c]"); if(!el) return;
+  cstate[+el.dataset.c] = !cstate[+el.dataset.c]; csave(); cdraw();
+});
+function recapPlan(){
+  const ok = TODO.filter((d,i)=>cstate[i]).map(d=>"- "+d[0]);
+  const ko = TODO.filter((d,i)=>!cstate[i]).map(d=>"- "+d[0]+(d[2]?"  (bloquant)":""));
+  return "Campagne Google Ads Vinifera Shop\nPoint au " + new Date().toLocaleDateString("fr-FR") +
+    "\n\nRÉGLÉ (" + ok.length + "/" + TODO.length + ") :\n" + (ok.join("\n") || "- rien pour l'instant") +
+    "\n\nRESTE À FOURNIR :\n" + (ko.join("\n") || "- rien, tout est prêt");
+}
+document.getElementById("expplan").addEventListener("click", () => {
+  dl("vinifera-points-a-fournir.txt", recapPlan(), "text/plain;charset=utf-8");
+});
+document.getElementById("copyplan").addEventListener("click", async () => {
+  try{ await navigator.clipboard.writeText(recapPlan()); alert("Récapitulatif copié."); }
+  catch(e){ prompt("Copiez ce texte :", recapPlan()); }
+});
+cdraw();
 </script>
 </body>
 </html>
