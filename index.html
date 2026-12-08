@@ -3,140 +3,160 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vinifera Shop · Plan de compte Google Ads</title>
+<title>Vinifera Shop · Campagne Google Ads</title>
 <style>
 :root{
   --bg:#FAF7F2; --card:#FFFFFF; --ink:#2A2119; --ink-2:#6B5D4F;
   --line:#E6DFD4; --amber:#B0712C; --amber-soft:#F5EADA;
   --green:#2F6B4F; --green-soft:#E6F0E9;
   --red:#A6392A; --red-soft:#F8E7E3;
-  --blue:#2F4F6B; --blue-soft:#E4ECF2;
+  --plum:#6B4A78; --plum-soft:#F0EAF3;
   --grey-soft:#F1EDE6;
   --shadow:0 1px 2px rgba(42,33,25,.06), 0 8px 24px rgba(42,33,25,.05);
-  --r:14px; --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --r:14px;
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);
   font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
-h1,h2,h3,h4{margin:0;font-weight:600;letter-spacing:-.01em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.01em}
 p{margin:0}
-code{font-family:var(--mono);font-size:13px;background:var(--grey-soft);
-  padding:2px 6px;border-radius:5px}
 
-header{padding:52px 0 36px;border-bottom:1px solid var(--line);
+header{padding:56px 0 40px;border-bottom:1px solid var(--line);
   background:linear-gradient(180deg,#FFFDF9 0%, var(--bg) 100%)}
 .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);font-weight:600}
-h1{font-size:36px;line-height:1.15;margin:10px 0 12px}
-.lede{font-size:17px;color:var(--ink-2);max-width:700px}
-.meta{margin-top:20px;font-size:13px;color:var(--ink-2)}
-.badge{display:inline-block;background:var(--ink);color:#fff;font-size:11px;font-weight:700;
-  letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+h1{font-size:38px;line-height:1.15;margin:10px 0 12px}
+.lede{font-size:17px;color:var(--ink-2);max-width:680px}
+.meta{margin-top:22px;font-size:13px;color:var(--ink-2)}
 
-section{padding:48px 0}
+section{padding:52px 0}
 section + section{border-top:1px solid var(--line)}
-.sec-head{margin-bottom:26px}
-.sec-head h2{font-size:24px}
-.sec-head p{color:var(--ink-2);margin-top:8px;max-width:780px}
+.sec-head{margin-bottom:28px}
+.sec-head h2{font-size:25px}
+.sec-head p{color:var(--ink-2);margin-top:8px;max-width:760px}
 .step{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;
   border-radius:50%;background:var(--ink);color:#fff;font-size:13px;font-weight:600;
   margin-right:10px;vertical-align:2px}
 
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
-  padding:22px 24px;box-shadow:var(--shadow)}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-@media(max-width:760px){.grid2{grid-template-columns:1fr}}
-
-table{width:100%;border-collapse:collapse;font-size:14px}
-.scroll{overflow-x:auto;background:var(--card);border:1px solid var(--line);
-  border-radius:var(--r);box-shadow:var(--shadow)}
-thead th{background:var(--grey-soft);text-align:left;font-weight:600;font-size:11.5px;
-  letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2);padding:11px 16px;
-  border-bottom:1px solid var(--line);white-space:nowrap}
-tbody td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
-tbody tr:last-child td{border-bottom:none}
-tbody td:first-child{font-weight:600;white-space:nowrap}
-
-.warn{border-left:4px solid var(--red);background:var(--red-soft);border-radius:0 10px 10px 0;
-  padding:16px 20px;margin-top:16px}
-.warn h4{font-size:14px;color:var(--red);margin-bottom:5px}
-.warn p{font-size:14px;color:#7A2E22}
-.info{border-left:4px solid var(--amber);background:var(--amber-soft);border-radius:0 10px 10px 0;
-  padding:16px 20px;margin-top:16px}
-.info h4{font-size:14px;margin-bottom:5px;color:#7C4A12}
-.info p{font-size:14px;color:#6B4A22}
-.ok{border-left:4px solid var(--green);background:var(--green-soft);border-radius:0 10px 10px 0;
-  padding:16px 20px;margin-top:16px}
-.ok h4{font-size:14px;color:var(--green);margin-bottom:5px}
-.ok p{font-size:14px;color:#24523C}
-
-/* sequence */
-.seq{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.sq{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
-  padding:20px 22px;box-shadow:var(--shadow);position:relative}
-.sq .st{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
-.sq.block .st{color:var(--red)}
-.sq.wait .st{color:var(--amber)}
-.sq.done .st{color:var(--green)}
-.sq h3{font-size:16px;margin:8px 0 6px}
-.sq p{font-size:13.5px;color:var(--ink-2)}
-
-/* phases enchères */
-.ph{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
-  padding:22px 24px;box-shadow:var(--shadow);margin-bottom:14px;
-  display:grid;grid-template-columns:140px 1fr;gap:22px}
-@media(max-width:760px){.ph{grid-template-columns:1fr;gap:10px}}
-.ph .when{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--amber)}
-.ph .strat{font-family:var(--mono);font-size:13px;background:var(--ink);color:#fff;
-  padding:3px 9px;border-radius:6px;display:inline-block;margin-top:6px}
-.ph h3{font-size:17px;margin-bottom:8px}
-.ph p{font-size:14.5px;color:var(--ink-2)}
-.ph ul{margin:10px 0 0;padding-left:18px;font-size:14px;color:var(--ink-2)}
-.ph li{margin-bottom:4px}
-
-/* listes copiables */
-.kwbox{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
-  overflow:hidden;box-shadow:var(--shadow);margin-bottom:16px}
-.kwhead{display:flex;align-items:center;gap:12px;padding:14px 18px;
-  border-bottom:1px solid var(--line);background:var(--grey-soft);flex-wrap:wrap}
-.kwhead h3{font-size:15px}
-.kwhead .n{font-size:12px;color:var(--ink-2)}
-.kwhead .sp{flex:1}
-.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 13px;
-  border-radius:8px;font-size:12.5px;font-weight:600;cursor:pointer;font-family:inherit;
-  transition:.15s;white-space:nowrap}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-weight:500;transition:.15s}
+.chip:hover{border-color:var(--amber);color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.spacer{flex:1}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 15px;
+  border-radius:9px;font-size:13px;font-weight:600;cursor:pointer;transition:.15s;font-family:inherit}
 .btn:hover{border-color:var(--amber)}
-.btn.ok{background:var(--green-soft);border-color:var(--green);color:var(--green)}
-.kwlist{padding:14px 18px;font-family:var(--mono);font-size:13px;line-height:1.85;
-  color:var(--ink);white-space:pre-wrap;word-break:break-word}
-.lp{padding:12px 18px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-2);
-  background:#FDFBF8}
-.lp b{color:var(--ink)}
+.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.primary:hover{background:#0F0C09}
 
-/* checklist setup */
-.item{display:flex;gap:14px;padding:14px 18px;border-bottom:1px solid var(--line);cursor:pointer}
-.item:last-child{border-bottom:none}
-.item:hover{background:#FDFBF8}
-.item.on{background:var(--green-soft)}
-.box{flex:0 0 20px;width:20px;height:20px;border:2px solid #C9BEB0;border-radius:5px;
-  margin-top:2px;display:flex;align-items:center;justify-content:center}
-.item.on .box{background:var(--green);border-color:var(--green)}
-.box svg{opacity:0;width:12px;height:12px}
-.item.on .box svg{opacity:1}
-.item .t{font-weight:600;font-size:14.5px}
-.item.on .t{color:var(--green)}
-.item .w{font-size:13px;color:var(--ink-2);margin-top:2px}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;
+  background:var(--line);border:1px solid var(--line);border-radius:var(--r);
+  overflow:hidden;margin-bottom:22px}
+.strip div{background:var(--card);padding:16px 18px}
+.strip .k{font-size:12px;color:var(--ink-2)}
+.strip .v{font-size:23px;font-weight:600;margin-top:3px;font-variant-numeric:tabular-nums}
 
-.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.rule{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
-  padding:20px 22px;box-shadow:var(--shadow)}
-.rule .n{font-size:26px;font-weight:600;letter-spacing:-.02em}
-.rule h3{font-size:14.5px;margin:6px 0 6px}
-.rule p{font-size:13.5px;color:var(--ink-2)}
+.tablewrap{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  overflow-x:auto;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:1080px}
+thead th:first-child,tbody td:first-child{min-width:190px}
+thead th{position:sticky;top:0;background:var(--grey-soft);text-align:left;font-weight:600;
+  font-size:12px;letter-spacing:.03em;text-transform:uppercase;color:var(--ink-2);
+  padding:12px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+tbody td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:middle}
+tbody tr:last-child td{border-bottom:none}
+tbody tr.out{opacity:.42}
+.kw{font-weight:600}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.t-prio{background:var(--amber-soft);color:#7C4A12}
+.t-sec{background:var(--grey-soft);color:var(--ink-2)}
+.t-test{background:#EFEAF5;color:#5B4A78}
+.t-no{background:var(--red-soft);color:var(--red)}
+.g-arm{background:var(--amber-soft);color:#7C4A12}
+.g-vin{background:var(--plum-soft);color:var(--plum)}
+.intent{font-size:13px;color:var(--ink-2)}
+.note{width:100%;border:1px solid transparent;background:transparent;border-radius:7px;
+  padding:6px 8px;font-family:inherit;font-size:13px;color:var(--ink)}
+.note:hover{border-color:var(--line)}
+.note:focus{outline:none;border-color:var(--amber);background:#fff}
+.note::placeholder{color:#B9AE9F}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.seg button{border:none;background:var(--card);padding:6px 11px;font-size:12.5px;font-weight:600;
+  cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.12s;white-space:nowrap}
+.seg button + button{border-left:1px solid var(--line)}
+.seg button:hover{background:var(--grey-soft)}
+.seg button.yes.on{background:var(--green-soft);color:var(--green)}
+.seg button.no.on{background:var(--red-soft);color:var(--red)}
+.seg button.wait.on{background:var(--grey-soft);color:var(--ink)}
+.addrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}
+.addrow input{border:1px solid var(--line);border-radius:9px;padding:9px 12px;font-family:inherit;
+  font-size:14px;background:var(--card);color:var(--ink)}
+.addrow input:focus{outline:none;border-color:var(--amber)}
+#newkw{flex:1;min-width:220px}
+.saved{font-size:12.5px;color:var(--green);opacity:0;transition:.3s}
+.saved.on{opacity:1}
 
-footer{padding:36px 0 60px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-2)}
+/* decision vins */
+.dec{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:760px){.dec{grid-template-columns:1fr}}
+.dcard{border-radius:var(--r);padding:22px 24px;border:1px solid var(--line);background:var(--card);
+  box-shadow:var(--shadow)}
+.dcard.ko{background:var(--red-soft);border-color:#EFCFC7}
+.dcard.ok{background:var(--green-soft);border-color:#CFE2D6}
+.dcard .big{font-size:30px;font-weight:600;letter-spacing:-.02em}
+.dcard.ko .big{color:var(--red)}
+.dcard.ok .big{color:var(--green)}
+.dcard h3{font-size:15px;margin-bottom:8px}
+.dcard p{font-size:14px;color:var(--ink-2);margin-top:8px}
+
+/* projection */
+.proj{display:grid;grid-template-columns:300px 1fr;gap:26px;align-items:start}
+.proj > *{min-width:0}
+@media(max-width:900px){.proj{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow)}
+.panel h3{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);margin-bottom:16px}
+.field{margin-bottom:18px}
+.field label{display:flex;justify-content:space-between;align-items:baseline;font-size:13.5px;margin-bottom:7px}
+.field label b{font-size:15px;font-variant-numeric:tabular-nums}
+.field .hint{display:block;font-size:12px;color:var(--ink-2);margin-top:5px;line-height:1.4}
+input[type=range]{width:100%;accent-color:var(--amber);height:20px}
+
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:22px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--shadow)}
+.kpi .k{font-size:12px;color:var(--ink-2)}
+.kpi .v{font-size:27px;font-weight:600;margin-top:4px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.kpi.hero{background:var(--ink);border-color:var(--ink);color:#fff;grid-column:1/-1;
+  display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:20px 24px}
+.kpi.hero .k{color:#C9BEB0;font-size:13px}
+.kpi.hero .v{font-size:36px;margin-top:2px}
+.verdict{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.v-ok{background:var(--green-soft);color:var(--green)}
+.v-ko{background:var(--red-soft);color:var(--red)}
+
+.chartcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow)}
+.chartcard h3{font-size:16px;margin-bottom:4px}
+.chartcard .sub{font-size:13.5px;color:var(--ink-2);margin-bottom:18px}
+svg{width:100%;height:auto;display:block}
+.legend{display:flex;gap:20px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-2);margin-top:14px}
+.legend span{display:flex;align-items:center;gap:7px}
+.sw{width:13px;height:13px;border-radius:4px;display:inline-block}
+.mtable{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:22px;min-width:620px}
+.mtable th{text-align:right;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;
+  color:var(--ink-2);padding:9px 10px;border-bottom:1px solid var(--line);font-weight:600}
+.mtable th:first-child{text-align:left}
+.mtable td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+.mtable td:first-child{text-align:left;font-weight:600;white-space:nowrap}
+.mtable tr.win td{background:var(--green-soft)}
+.scroll{overflow-x:auto}
+.callout{margin-top:24px;background:var(--amber-soft);border:1px solid #EBD9BF;border-radius:var(--r);padding:20px 22px}
+.callout h3{font-size:15px;margin-bottom:6px}
+.callout p{font-size:14px;color:#6B4A22}
+
+footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-2)}
 </style>
 </head>
 <body>
@@ -144,117 +164,68 @@ footer{padding:36px 0 60px;border-top:1px solid var(--line);font-size:13px;color
 <header>
   <div class="wrap">
     <div class="eyebrow">Vinifera Shop</div>
-    <h1>Plan de compte Google Ads</h1>
-    <p class="lede">Structure du compte, groupes d'annonces, stratégie d'enchères et règles de
-      pilotage. Document opérationnel, à ne pas transmettre au client en l'état.</p>
-    <p class="meta"><span class="badge">Interne FFY</span> &nbsp; 8 décembre 2026 · Vérifications
-      techniques faites sur vinifera-shop.com le même jour</p>
+    <h1>Campagne Google&nbsp;Ads</h1>
+    <p class="lede">Les recherches sur lesquelles nous proposons d'être visible, pour les armagnacs
+      comme pour les vins, et ce que cela donne en budget. À vous de valider, d'écarter ou d'ajouter.</p>
+    <p class="meta">Préparé par Flying For You · Décembre 2026</p>
   </div>
 </header>
 
 <section>
   <div class="wrap">
     <div class="sec-head">
-      <h2>Séquence de déblocage</h2>
-      <p>Trois dépendances en chaîne. Aucune étape ne peut commencer avant la précédente, et
-        c'est la première qui bloque tout depuis plusieurs semaines.</p>
-    </div>
-    <div class="seq">
-      <div class="sq block">
-        <div class="st">Bloqué</div>
-        <h3>1. Carte bancaire client</h3>
-        <p>Nécessaire pour finaliser la création du compte Google Ads. Seul point d'arrêt
-          aujourd'hui. Relancer Thomas Rosalia avec le lien direct de la page de facturation.</p>
-      </div>
-      <div class="sq wait">
-        <div class="st">En attente</div>
-        <h3>2. Compte Google Ads</h3>
-        <p>Deux réglages irréversibles à la création : devise <code>EUR</code> et fuseau
-          <code>Europe/Paris</code>. Une erreur ici oblige à rouvrir un compte.</p>
-      </div>
-      <div class="sq wait">
-        <div class="st">En attente</div>
-        <h3>3. Conversion « Achat » avec valeur</h3>
-        <p>Le tag porte l'identifiant du compte Ads, donc impossible à poser avant. Sans lui,
-          aucune stratégie d'enchères intelligente n'a de données à exploiter.</p>
-      </div>
+      <h2><span class="step">1</span>Les mots-clés</h2>
+      <p>Chaque ligne est une recherche que des gens font réellement sur Google, en France, chaque
+        mois. Notre sélection est déjà cochée : retirez ce qui ne vous parle pas, tranchez les
+        lignes en attente, ajoutez les vôtres en bas. Vos choix sont enregistrés au fur et à mesure
+        dans ce navigateur, et le bouton d'export génère le fichier à nous renvoyer.</p>
     </div>
 
-    <div class="ok">
-      <h4>État vérifié le 8 décembre sur la boutique</h4>
-      <p>Google Tag Manager est installé en pixel personnalisé Shopify (« GTM - Vinifera Shop »,
-        finalités Analytics, Marketing, Revente de données), déclenché après consentement.
-        Google Analytics 4 est connecté sous <code>G-DEEFRDN0HZ</code> via le canal Google &amp;
-        YouTube, avec les onze événements e-commerce actifs, <b>purchase compris et valorisé</b>.
-        Le catalogue est complet, 13 produits sur 13 disponibles.</p>
+    <div class="strip">
+      <div><div class="k">Mots-clés retenus</div><div class="v" id="s-count">0</div></div>
+      <div><div class="k">Recherches par mois</div><div class="v" id="s-vol">0</div></div>
+      <div><div class="k">Coût moyen d'un clic</div><div class="v" id="s-cpc">0</div></div>
+      <div><div class="k">En attente de votre avis</div><div class="v" id="s-wait">0</div></div>
     </div>
 
-    <div class="warn">
-      <h4>Aucun identifiant Google Ads sur le site</h4>
-      <p>Recherche de <code>AW-</code> infructueuse dans le code de la page et dans la
-        configuration des quatre pixels Shopify. Les onze événements pointent tous vers
-        <code>G-DEEFRDN0HZ</code>, donc vers Analytics seul. C'est normal tant que le compte Ads
-        n'existe pas, mais cela signifie que le jour J il reste un tag à poser avant toute
-        diffusion.</p>
+    <div class="bar">
+      <button class="chip on" data-g="all">Toutes les gammes</button>
+      <button class="chip" data-g="arm">Armagnacs</button>
+      <button class="chip" data-g="vin">Vins</button>
+      <span class="sep"></span>
+      <button class="chip on" data-f="all">Tous</button>
+      <button class="chip" data-f="wait">En attente</button>
+      <button class="chip" data-f="yes">Retenus</button>
+      <button class="chip" data-f="no">Écartés</button>
+      <span class="spacer"></span>
+      <span class="saved" id="saved">Enregistré</span>
+      <button class="btn" id="reset">Repartir de zéro</button>
     </div>
 
-    <div class="info">
-      <h4>GTM est en bac à sable, pas dans le thème</h4>
-      <p>Installé comme pixel personnalisé, GTM tourne dans le sandbox Shopify sans accès au DOM.
-        Suffisant pour le suivi e-commerce standard, bloquant pour tout suivi d'interaction sur la
-        page (clic sur un bouton précis, scroll, formulaire). À savoir avant de promettre ce type
-        de mesure au client.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="sec-head">
-      <h2><span class="step">1</span>Paramétrage du compte</h2>
-    </div>
-    <div class="scroll">
+    <div class="tablewrap">
       <table>
-        <thead><tr><th>Réglage</th><th>Valeur</th><th>Pourquoi</th></tr></thead>
-        <tbody>
-          <tr><td>Devise</td><td><code>EUR</code></td><td>Irréversible après création</td></tr>
-          <tr><td>Fuseau horaire</td><td><code>Europe/Paris</code></td><td>Irréversible, et fausse tout le reporting si raté</td></tr>
-          <tr><td>Facturation</td><td>CB du client</td><td>Point bloquant actuel. Alternative : CB FFY et refacturation du budget média</td></tr>
-          <tr><td>Conversion principale</td><td>Achat, valeur dynamique, « Principale »</td><td>Seule action qui alimente les enchères</td></tr>
-          <tr><td>Source de la conversion</td><td>Tag Ads via le canal Google &amp; YouTube</td><td>Plus fiable que l'import GA4, qui ajoute un délai et une déduplication capricieuse</td></tr>
-          <tr><td>Conversions secondaires</td><td>add_to_cart, begin_checkout en « Observation »</td><td>Jamais en principale, sinon les enchères optimisent sur du signal creux</td></tr>
-          <tr><td>Comptabilisation</td><td>Chaque conversion</td><td>E-commerce : deux commandes valent deux conversions</td></tr>
-          <tr><td>Attribution</td><td>Data-driven</td><td>Défaut Google, le plus juste sur un parcours multi-visites</td></tr>
-          <tr><td>Fenêtre de conversion</td><td>30 jours</td><td>Achat réfléchi, panier élevé, plusieurs visites avant décision</td></tr>
-          <tr><td>Mots-clés négatifs</td><td>Liste partagée au niveau compte</td><td>Resservira si une campagne Shopping est ouverte plus tard</td></tr>
-        </tbody>
+        <thead>
+          <tr>
+            <th>Mot-clé</th><th>Gamme</th>
+            <th class="num">Recherches<br>par mois</th><th class="num">Coût<br>d'un clic</th>
+            <th>Ce que la personne cherche</th><th>Notre recommandation</th>
+            <th>Votre décision</th><th>Votre commentaire</th>
+          </tr>
+        </thead>
+        <tbody id="tb"></tbody>
       </table>
     </div>
-  </div>
-</section>
 
-<section>
-  <div class="wrap">
-    <div class="sec-head">
-      <h2><span class="step">2</span>La campagne</h2>
-      <p>Une seule campagne, conformément à la demande. Nom retenu : <code>FR | Search | Armagnac</code>.</p>
+    <div class="addrow">
+      <input id="newkw" placeholder="Ajouter un mot-clé auquel vous pensez, par exemple : armagnac 1975">
+      <input id="newnote" placeholder="Pourquoi ?" style="min-width:200px">
+      <button class="btn primary" id="add">Ajouter</button>
     </div>
-    <div class="scroll">
-      <table>
-        <thead><tr><th>Réglage</th><th>Valeur</th><th>Pourquoi</th></tr></thead>
-        <tbody>
-          <tr><td>Type</td><td>Recherche, sans action secondaire</td><td>Pas d'extension automatique vers Display</td></tr>
-          <tr><td>Réseaux</td><td>Partenaires du Réseau de Recherche désactivés, Display désactivé</td><td>Qualité de trafic incontrôlable, à bannir sur petit budget</td></tr>
-          <tr><td>Zone</td><td>France</td><td></td></tr>
-          <tr><td>Option de zone</td><td>Présence : personnes se trouvant dans la zone</td><td>L'option « intérêt » par défaut fait payer des clics du monde entier</td></tr>
-          <tr><td>Langue</td><td>Français</td><td></td></tr>
-          <tr><td>Budget de départ</td><td>35 € / jour</td><td>50 € minimum si passage direct aux enchères intelligentes</td></tr>
-          <tr><td>Calendrier</td><td>7j/7, ajustement +20 % 18h-23h et week-end</td><td>Pics d'achat plaisir</td></tr>
-          <tr><td>Rotation des annonces</td><td>Optimiser</td><td></td></tr>
-          <tr><td>Démographie</td><td>Aucune exclusion</td><td>Les tranches Google démarrent à 18-24, il n'existe pas de case « moins de 18 ans ». Exclure « Inconnu » couperait une grosse part du volume pour rien</td></tr>
-          <tr><td>Conformité alcool</td><td>Règles alcool de Google</td><td>Pas de certification requise en France. C'est la politique Google qui gère l'âge, pas le ciblage démographique</td></tr>
-        </tbody>
-      </table>
+
+    <div class="bar" style="margin-top:22px">
+      <button class="btn primary" id="exp">Exporter mes choix (fichier à renvoyer)</button>
+      <button class="btn" id="expcsv">Exporter en tableur (CSV)</button>
+      <button class="btn" id="copy">Copier le récapitulatif</button>
     </div>
   </div>
 </section>
@@ -262,98 +233,30 @@ footer{padding:36px 0 60px;border-top:1px solid var(--line);font-size:13px;color
 <section>
   <div class="wrap">
     <div class="sec-head">
-      <h2><span class="step">3</span>Quatre groupes d'annonces</h2>
-      <p>Correspondance exacte et expression uniquement, jamais de requête large au lancement.
-        Les listes ci-dessous sont prêtes à coller dans l'éditeur Google Ads.</p>
+      <h2><span class="step">2</span>Une décision à prendre sur les vins</h2>
+      <p>Les recherches autour du vin blanc de Gascogne coûtent très peu cher au clic, entre 6 et
+        23 centimes. C'est une vraie opportunité, mais elle ne devient rentable qu'à une condition.</p>
     </div>
-
-    <div class="kwbox">
-      <div class="kwhead">
-        <h3>AG1 · Achat armagnac</h3>
-        <span class="n" data-count>7 mots-clés</span>
-        <span class="sp"></span>
-        <button class="btn" data-copy>Copier la liste</button>
+    <div class="dec">
+      <div class="dcard ko">
+        <h3>Si vous vendez à la bouteille</h3>
+        <div class="big">3,7 %</div>
+        <p>C'est la part de visiteurs qui devrait acheter pour que la publicité soit rentable sur
+          une bouteille à 9 €. Aucun site n'atteint ce niveau. Chaque euro investi vous en coûterait.</p>
       </div>
-      <div class="kwlist">acheter armagnac
-achat armagnac
-armagnac en ligne
-acheter armagnac en ligne
-vente armagnac
-bouteille armagnac
-armagnac prix</div>
-      <div class="lp"><b>Page d'arrivée :</b> collection Armagnacs &nbsp;·&nbsp;
-        <b>Angle :</b> Bas-Armagnac, maison familiale, livraison offerte dès 90 €</div>
-    </div>
-
-    <div class="kwbox">
-      <div class="kwhead">
-        <h3>AG2 · Millésimes et année de naissance</h3>
-        <span class="n" data-count>19 mots-clés</span>
-        <span class="sp"></span>
-        <button class="btn" data-copy>Copier la liste</button>
+      <div class="dcard ok">
+        <h3>Si vous proposez un carton de 6</h3>
+        <div class="big">0,65 %</div>
+        <p>À 51 € le carton, il suffit que 6 visiteurs sur 1 000 commandent. C'est un niveau
+          courant, et le volet vin devient alors nettement rentable.</p>
       </div>
-      <div class="kwlist">armagnac millésimé
-armagnac année de naissance
-cadeau année de naissance
-alcool année de naissance
-bouteille année de naissance
-vieil armagnac
-armagnac brut de fût
-armagnac 40 ans
-armagnac 50 ans
-armagnac 1981
-armagnac 1984
-armagnac 1998
-armagnac 2003
-armagnac 1995
-armagnac 1989
-armagnac 1979
-armagnac 1990
-armagnac 1980
-armagnac 1970</div>
-      <div class="lp"><b>Page d'arrivée :</b> <code>/pages/armagnacs-millesimes-par-annee</code>,
-        déjà en ligne, 1941 à 2016 &nbsp;·&nbsp; <b>Angle :</b> millésime de votre année, brut de
-        fût, non filtré. <b>Groupe prioritaire</b> : paniers de 67 à 204 €.</div>
     </div>
-
-    <div class="kwbox">
-      <div class="kwhead">
-        <h3>AG3 · Qualités</h3>
-        <span class="n" data-count>5 mots-clés</span>
-        <span class="sp"></span>
-        <button class="btn" data-copy>Copier la liste</button>
-      </div>
-      <div class="kwlist">armagnac xo
-armagnac hors d'âge
-armagnac vsop
-armagnac vs
-blanche d'armagnac</div>
-      <div class="lp"><b>Page d'arrivée :</b> la fiche produit correspondante, une annonce par
-        qualité &nbsp;·&nbsp; <b>Angle :</b> vieillissement en fût de chêne français, degré, âge</div>
-    </div>
-
-    <div class="kwbox">
-      <div class="kwhead">
-        <h3>AG4 · Bas-Armagnac</h3>
-        <span class="n" data-count>2 mots-clés</span>
-        <span class="sp"></span>
-        <button class="btn" data-copy>Copier la liste</button>
-      </div>
-      <div class="kwlist">bas armagnac
-meilleur armagnac</div>
-      <div class="lp"><b>Page d'arrivée :</b> collection Armagnacs &nbsp;·&nbsp;
-        <b>Angle :</b> terroir du Bas-Armagnac. <code>meilleur armagnac</code> à n'ouvrir qu'au
-        mois 2 : requête comparative, conversion tardive.</div>
-    </div>
-
-    <div class="info">
-      <h4>Deux changements par rapport à la version de septembre</h4>
-      <p>Millésimes et Année de naissance sont fusionnés : les deux pointent désormais vers la
-        même page, qui existe déjà sur le site, donc les séparer n'avait plus de sens. Et le groupe
-        Coffret &amp; cadeau est supprimé, parce qu'il n'y a aucun coffret ni pack multi-bouteilles
-        au catalogue. Acheter « coffret armagnac » pour envoyer vers une bouteille à l'unité, c'est
-        payer un rebond. À rouvrir si le client crée l'offre, recommandation à lui faire avant
-        novembre prochain.</p>
+    <div class="callout">
+      <h3>Concrètement</h3>
+      <p>Créer une référence « carton de 6 bouteilles » sur votre boutique prend moins d'une heure,
+        et c'est ce qui rend toute la partie vin possible. Sans elle, nous préférons ne pas lancer
+        les mots-clés vin plutôt que de dépenser votre budget sans retour. Pensez aussi au coût
+        d'expédition : le vin est lourd, c'est lui qui mange la marge.</p>
     </div>
   </div>
 </section>
@@ -361,399 +264,462 @@ meilleur armagnac</div>
 <section>
   <div class="wrap">
     <div class="sec-head">
-      <h2><span class="step">4</span>Stratégie d'enchères</h2>
-      <p>Le client penche pour des enchères intelligentes dès le départ. C'est jouable, mais pas
-        sous la forme à laquelle on pense spontanément.</p>
+      <h2><span class="step">3</span>Ce que ça donne en budget</h2>
+      <p>Les armagnacs et les vins n'ont ni le même panier ni le même coût au clic, donc ils se
+        pilotent séparément. Choisissez la gamme, puis déplacez les curseurs.</p>
     </div>
 
-    <div class="warn">
-      <h4>« Maximiser les conversions » est le mauvais choix ici</h4>
-      <p>Les produits de la campagne vont de 36 € à 204 €, soit un rapport de 1 à 6. Cette
-        stratégie traite les deux ventes comme identiques et ira donc chercher ce qui convertit le
-        plus facilement, c'est-à-dire le moins cher. Résultat : du volume de commandes et un ROAS
-        décevant, alors que c'est le groupe Millésimes qu'on veut faire grossir. La bonne
-        stratégie est <b>Maximiser la valeur de conversion</b>, qui fait le même travail mais
-        compte en euros.</p>
+    <div class="bar">
+      <button class="chip on" data-u="arm">Armagnacs</button>
+      <button class="chip" data-u="vin">Vins de Gascogne</button>
     </div>
 
-    <div style="margin-top:24px">
-      <div class="ph">
-        <div>
-          <div class="when">Semaines 1 à 3</div>
-          <span class="strat">Maximiser les clics</span>
+    <div class="proj">
+      <div class="panel">
+        <h3>Vos hypothèses</h3>
+        <div class="field">
+          <label>Budget par jour <b id="l-bud">35 €</b></label>
+          <input type="range" id="i-bud" min="5" max="150" step="5" value="35">
+          <span class="hint">Soit <b id="l-mois">1 064 €</b> par mois. C'est un plafond : Google
+            ne dépensera jamais plus.</span>
         </div>
-        <div>
-          <h3>Accumuler des données à coût maîtrisé</h3>
-          <p>Seule famille de stratégies qui autorise un plafond de CPC. Les stratégies basées sur
-            les conversions n'en acceptent aucun : en phase d'apprentissage les enchères peuvent
-            monter à 2 ou 3 € le clic, ce qui sur 35 € par jour donne une douzaine de clics et une
-            conversion tous les quatre ou cinq jours.</p>
-          <ul>
-            <li>Plafond de CPC : 0,60 €</li>
-            <li>Objectif : premières conversions enregistrées, requêtes réelles observées</li>
-            <li>Ajout quotidien de négatifs depuis le rapport sur les termes de recherche</li>
-          </ul>
+        <div class="field">
+          <label>Coût d'un clic <b id="l-cpc">0,62 €</b></label>
+          <input type="range" id="i-cpc" min="0.05" max="1.20" step="0.01" value="0.62">
+          <span class="hint">Fixé par la concurrence sur le mot-clé.
+            <a href="#" id="usecpc" style="color:var(--amber)">Utiliser le coût moyen des mots-clés retenus</a></span>
+        </div>
+        <div class="field">
+          <label>Visiteurs qui achètent <b id="l-cvr">1,6 %</b></label>
+          <input type="range" id="i-cvr" min="0.2" max="4" step="0.1" value="1.6">
+          <span class="hint">Environ 1 commande pour <b id="l-ratio">63</b> visiteurs. C'est
+            l'hypothèse la plus incertaine du modèle : elle sera remplacée par votre chiffre réel
+            dès les premières semaines de diffusion.</span>
+        </div>
+        <div class="field">
+          <label>Panier moyen <b id="l-aov">88 €</b></label>
+          <input type="range" id="i-aov" min="9" max="200" step="1" value="88">
+          <span class="hint" id="h-aov">Montant moyen d'une commande. La livraison offerte dès
+            90 € pousse vers deux bouteilles.</span>
+        </div>
+        <div class="field" style="margin-bottom:0">
+          <label>Votre marge <b id="l-mrg">45 %</b></label>
+          <input type="range" id="i-mrg" min="15" max="75" step="1" value="45">
+          <span class="hint">Ce qu'il vous reste sur une vente, après le coût de la bouteille et
+            l'expédition.</span>
         </div>
       </div>
 
-      <div class="ph">
-        <div>
-          <div class="when">Semaines 4 à 8</div>
-          <span class="strat">Maximiser la valeur de conversion</span>
+      <div>
+        <div class="kpis">
+          <div class="kpi hero">
+            <div>
+              <div class="k">Pour 1 € dépensé en publicité, vous encaissez</div>
+              <div class="v" id="k-roas">2,27 €</div>
+            </div>
+            <span class="verdict v-ok" id="k-verdict">Rentable</span>
+          </div>
+          <div class="kpi"><div class="k">Visiteurs par mois</div><div class="v" id="k-clics">0</div></div>
+          <div class="kpi"><div class="k">Commandes par mois</div><div class="v" id="k-cmd">0</div></div>
+          <div class="kpi"><div class="k">Chiffre d'affaires</div><div class="v" id="k-ca">0 €</div></div>
+          <div class="kpi"><div class="k">Coût d'une commande</div><div class="v" id="k-cpa">0 €</div></div>
+          <div class="kpi"><div class="k">Ce qu'il vous reste</div><div class="v" id="k-net">0 €</div></div>
         </div>
-        <div>
-          <h3>Passer aux euros, sans cible</h3>
-          <p>Bascule sans ROAS cible pour laisser l'algorithme apprendre librement. Fixer une
-            cible trop tôt bride la diffusion et allonge l'apprentissage.</p>
-          <ul>
-            <li>Aucun ROAS cible à ce stade</li>
-            <li>Ne plus toucher aux enchères pendant les 14 premiers jours : chaque modification
-              relance la période d'apprentissage</li>
-          </ul>
+
+        <div class="chartcard">
+          <h3>Sur les six premiers mois</h3>
+          <p class="sub">Une campagne démarre lentement : Google a besoin de données pour
+            comprendre qui achète. Voici l'argent gagné ou perdu, cumulé mois après mois.</p>
+          <svg id="chart" viewBox="0 0 760 300" role="img" aria-label="Marge nette cumulée"></svg>
+          <div class="legend">
+            <span><i class="sw" style="background:#B0712C"></i> Investissement publicitaire</span>
+            <span><i class="sw" style="background:#2F6B4F"></i> Marge dégagée</span>
+            <span><i class="sw" style="background:#2A2119"></i> Résultat cumulé</span>
+          </div>
+          <div class="scroll">
+            <table class="mtable">
+              <thead><tr><th>Mois</th><th>Budget/jour</th><th>Dépense</th><th>Visiteurs</th>
+                <th>Commandes</th><th>Chiffre d'affaires</th><th>Pour 1 € dépensé</th>
+                <th>Résultat cumulé</th></tr></thead>
+              <tbody id="mtb"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="callout">
+          <h3>Le seuil à retenir</h3>
+          <p id="c-text"></p>
         </div>
       </div>
-
-      <div class="ph">
-        <div>
-          <div class="when">Dès 30 conversions sur 30 jours</div>
-          <span class="strat">+ ROAS cible 250 %</span>
-        </div>
-        <div>
-          <h3>Piloter la rentabilité</h3>
-          <p>C'est à ce moment seulement qu'on peut fixer des cibles différenciées par groupe
-            d'annonces, et donc protéger AG2 contre l'appétit en budget d'AG4.</p>
-          <ul>
-            <li>ROAS cible campagne : 250 %, soit au-dessus du seuil de rentabilité de 222 %</li>
-            <li>Puis cible par groupe : AG2 plus permissif, AG4 plus exigeant</li>
-            <li>Ajustements par pas de 10 %, jamais plus, et pas plus d'une fois par semaine</li>
-          </ul>
-        </div>
-      </div>
     </div>
-
-    <div class="info">
-      <h4>Si le client veut vraiment automatiser dès le jour 1</h4>
-      <p>C'est possible, mais le budget de départ doit passer à 50 € par jour minimum. En dessous,
-        l'apprentissage ne converge pas et on brûle le budget du premier mois sans rien en tirer.
-        Dans ce cas, on démarre directement en Maximiser la valeur de conversion, en sautant la
-        phase 1.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="sec-head">
-      <h2><span class="step">5</span>Mots-clés négatifs</h2>
-      <p>À charger en liste partagée au niveau du compte, avant le premier euro dépensé.
-        Correspondance large.</p>
-    </div>
-    <div class="kwbox">
-      <div class="kwhead">
-        <h3>Liste de négatifs au lancement</h3>
-        <span class="sp"></span>
-        <button class="btn" data-copy>Copier la liste</button>
-      </div>
-      <div class="kwlist">cognac
-whisky
-whiskey
-champagne
-gin
-rhum
-vodka
-bière
-porto
-calvados
-bourbon
-scotch
-tequila
-pastis
-wikipedia
-définition
-c'est quoi
-comment
-différence
-histoire
-fabrication
-degré
-calories
-recette
-recettes
-pruneaux
-cuisine
-cocktail
-sauce
-bienfaits
-gratuit
-emploi
-recrutement
-offre d'emploi
-stage
-visite
-tourisme
-musée
-cave coopérative
-salon
-dégustation gratuite
-concours
-jeu
-occasion
-leboncoin
-ebay
-vide grenier
-estimation
-cote
-valeur
-ancienne bouteille
-vieille bouteille
-revendre
-expertise
-leclerc
-carrefour
-intermarché
-auchan
-lidl
-super u
-casino
-monoprix
-promo supermarché
-catalogue
-drive
-belgique
-suisse
-canada
-québec
-algérie
-maroc
-gros
-grossiste
-en gros
-palette
-vrac
-hennessy
-rémy martin
-martell
-courvoisier
-camus
-jack daniels
-vin rouge
-vin rosé
-vin blanc sec
-cidre
-sangria</div>
-      <div class="lp">Les deux plus rentables de la liste : <code>recette</code> et
-        <code>pruneaux</code>. « Recette pruneaux à l'armagnac » pèse environ 1 900 recherches par
-        mois et siphonnerait le budget sans produire une seule vente.</div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="sec-head">
-      <h2><span class="step">6</span>Annonces et extensions</h2>
-      <p>Deux annonces responsives par groupe pour laisser Google tester, 15 titres et 4
-        descriptions chacune.</p>
-    </div>
-    <div class="grid2">
-      <div class="card">
-        <h3 style="font-size:15px;margin-bottom:10px;color:var(--green)">Autorisé par la loi Évin</h3>
-        <ul style="margin:0;padding-left:18px;font-size:14px;color:var(--ink-2)">
-          <li>Origine, terroir, nom du domaine</li>
-          <li>Mode d'élaboration, vieillissement</li>
-          <li>Degré, millésime, âge</li>
-          <li>Récompenses et médailles obtenues</li>
-          <li>Prix et conditions de livraison</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3 style="font-size:15px;margin-bottom:10px;color:var(--red)">Interdit</h3>
-        <ul style="margin:0;padding-left:18px;font-size:14px;color:var(--ink-2)">
-          <li>Plaisir, convivialité, fête</li>
-          <li>Personne qui consomme, mise en scène</li>
-          <li>Réussite, séduction, performance</li>
-          <li>Tout ce qui relève de l'ambiance plutôt que du produit</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="warn">
-      <h4>Attention à l'accroche « 4,8/5 sur 320 avis »</h4>
-      <p>Tentante, mais la loi Évin limite le message aux éléments objectifs limitativement
-        énumérés, et les avis clients n'en font pas partie. En revanche
-        <code>Livraison offerte dès 90 €</code> et <code>Expédié en 48 h</code> passent sans
-        difficulté.</p>
-    </div>
-
-    <div class="info">
-      <h4>Extensions à configurer</h4>
-      <p>Liens annexes par gamme (Millésimes, XO, Hors d'Âge, Blanche), accroches, extraits de
-        site, extension de prix. Et la mention sanitaire doit figurer sur les pages d'arrivée :
-        si elle manque, Google peut refuser la diffusion sans prévenir. Vérifiée présente sur le
-        site le 8 décembre.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="sec-head">
-      <h2><span class="step">7</span>Règles de pilotage</h2>
-      <p>Fixées à l'avance pour que les décisions ne dépendent pas d'une mauvaise semaine.</p>
-    </div>
-    <div class="rules">
-      <div class="rule">
-        <div class="n">2,22x</div>
-        <h3>Seuil de rentabilité</h3>
-        <p>Calculé sur 45 % de marge brute. En dessous, chaque euro dépensé détruit de la marge.
-          Hausse de budget seulement au-dessus, et après deux semaines confirmées.</p>
-      </div>
-      <div class="rule">
-        <div class="n">37 €</div>
-        <h3>Point de coupe</h3>
-        <p>Un mot-clé qui a dépensé plus de 37 € sans une seule vente passe en pause. C'est la
-          marge brute d'une commande moyenne : au-delà, il ne se rattrape plus.</p>
-      </div>
-      <div class="rule">
-        <div class="n">1,7 %</div>
-        <h3>Taux de conversion plancher</h3>
-        <p>En dessous, au CPC cible de 0,62 €, la campagne perd de l'argent. C'est l'hypothèse
-          la plus fragile du modèle, à remplacer par le chiffre réel du Shopify.</p>
-      </div>
-      <div class="rule">
-        <div class="n">14 j</div>
-        <h3>Période d'apprentissage</h3>
-        <p>Après chaque changement de stratégie d'enchères, ne rien toucher pendant 14 jours.
-          Chaque modification relance le compteur.</p>
-      </div>
-    </div>
-    <div class="info">
-      <h4>Cadence</h4>
-      <p>Surveillance quotidienne la première semaine, essentiellement pour les négatifs. Point
-        hebdomadaire le premier mois, puis mensuel. Les trois chiffres remontés au client :
-        dépense, nombre de commandes, euros encaissés par euro investi.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="sec-head">
-      <h2><span class="step">8</span>Hors périmètre, et pourquoi</h2>
-    </div>
-    <div class="scroll">
-      <table>
-        <thead><tr><th>Écarté</th><th>Raison</th><th>Condition de réouverture</th></tr></thead>
-        <tbody>
-          <tr>
-            <td>Vins Côtes de Gascogne</td>
-            <td>0,30 à 0,47 € le clic pour une bouteille à 9 €. Perte structurelle à l'unité.</td>
-            <td>Création d'une offre carton de 6 ou 12</td>
-          </tr>
-          <tr>
-            <td>Coffrets et cadeaux</td>
-            <td>Aucun coffret ni pack au catalogue. L'annonce mènerait à une bouteille à l'unité.</td>
-            <td>Création d'une offre coffret, idéalement avant octobre</td>
-          </tr>
-          <tr>
-            <td>Mots-clés concurrents<br>(Darroze, Delord, Castarède)</td>
-            <td>Taux de conversion faible, les gens qui cherchent une marque changent rarement d'avis.</td>
-            <td>Deux mois de rentabilité confirmée sur le cœur</td>
-          </tr>
-          <tr>
-            <td>Mots-clés de marque</td>
-            <td>Retirés à la demande. Le trafic de marque sera capté en organique.</td>
-            <td>Décision client</td>
-          </tr>
-          <tr>
-            <td>Shopping et Performance Max</td>
-            <td>Une seule campagne demandée. Le flux Merchant Center n'existe pas.</td>
-            <td>Après rentabilité du Search, c'est la suite logique sur ce catalogue</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="sec-head">
-      <h2><span class="step">9</span>Checklist de mise en place</h2>
-      <p>Dans l'ordre, le jour où la carte bancaire arrive. Cochez pour suivre, l'état est
-        enregistré dans ce navigateur.</p>
-    </div>
-    <div class="kwbox"><div id="cl"></div></div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    Flying For You · Document interne. Les volumes de recherche sont des estimations à confirmer
-    sur le compte Google Ads une fois ouvert. Le taux de conversion et le panier moyen sont des
-    hypothèses, à remplacer par les chiffres réels du Shopify dès qu'ils sont disponibles.
+    Flying For You · Les volumes de recherche proviennent de l'outil de planification Google, à
+    confirmer sur le compte publicitaire une fois ouvert. Vos choix restent sur votre ordinateur,
+    rien n'est envoyé automatiquement : pensez à exporter le fichier.
   </div>
 </footer>
 
 <script>
-// --- boutons copier ---
-document.querySelectorAll('[data-copy]').forEach(btn => {
-  btn.addEventListener('click', async () => {
-    const txt = btn.closest('.kwbox').querySelector('.kwlist').innerText;
-    try {
-      await navigator.clipboard.writeText(txt);
-      const old = btn.textContent;
-      btn.textContent = 'Copié';
-      btn.classList.add('ok');
-      setTimeout(() => { btn.textContent = old; btn.classList.remove('ok'); }, 1600);
-    } catch(e) { prompt('Copiez cette liste :', txt); }
-  });
-});
+// mot-clé, gamme, recherches/mois, coût du clic, intention, reco, pourquoi
+const DATA = [
+  // ---------- ARMAGNACS ----------
+  ["acheter armagnac","arm",880,0.65,"Veut acheter","prio","Le mot-clé central. Intention d'achat directe."],
+  ["achat armagnac","arm",320,0.60,"Veut acheter","prio","Même intention, autre formulation."],
+  ["armagnac en ligne","arm",260,0.58,"Veut acheter","prio","Cherche explicitement une boutique."],
+  ["acheter armagnac en ligne","arm",170,0.62,"Veut acheter","prio","Formulation longue, la plus rentable."],
+  ["armagnac millésimé","arm",1000,0.55,"Compare avant d'acheter","prio","Renvoie vers vos bouteilles de 67 € à 204 €."],
+  ["armagnac année de naissance","arm",720,0.60,"Veut acheter","prio","Cadeau : le prix compte peu."],
+  ["cadeau année de naissance","arm",880,0.75,"Veut acheter","prio","Le meilleur rapport volume / panier."],
+  ["alcool année de naissance","arm",590,0.70,"Veut acheter","prio","Peu de spiritueux millésimés à ce prix : l'armagnac capte bien."],
+  ["bas armagnac","arm",2400,0.45,"Se renseigne","prio","Vos armagnacs sont des Bas-Armagnac : correspondance exacte."],
+  ["armagnac xo","arm",1300,0.50,"Compare avant d'acheter","prio","Votre XO à 58 €."],
+  ["armagnac hors d'âge","arm",880,0.48,"Compare avant d'acheter","prio","Votre Hors d'Âge à 67 €."],
+  ["bouteille armagnac","arm",590,0.45,"Compare avant d'acheter","sec","Bon volume, intention mixte."],
+  ["armagnac prix","arm",720,0.35,"Compare avant d'acheter","sec","Compare les prix : à surveiller."],
+  ["vieil armagnac","arm",390,0.44,"Compare avant d'acheter","sec","Requête d'amateur, panier élevé."],
+  ["armagnac vsop","arm",590,0.45,"Compare avant d'acheter","sec","Votre VSOP à 43 €."],
+  ["blanche d'armagnac","arm",480,0.35,"Se renseigne","sec","Peu de concurrence, clic bon marché."],
+  ["armagnac brut de fût","arm",170,0.42,"Compare avant d'acheter","sec","Correspond à la collection Laoué."],
+  ["armagnac vs","arm",260,0.40,"Compare avant d'acheter","sec","Entrée de gamme à 40 €, marge plus faible."],
+  ["bouteille année de naissance","arm",320,0.65,"Veut acheter","sec","Variante de la recherche cadeau."],
+  ["armagnac 50 ans","arm",260,0.52,"Compare avant d'acheter","sec","Anniversaire rond, panier le plus élevé."],
+  ["armagnac 40 ans","arm",210,0.50,"Compare avant d'acheter","sec","Anniversaire rond."],
+  ["vente armagnac","arm",140,0.55,"Veut acheter","sec","Attire aussi des revendeurs."],
+  ["armagnac 1981","arm",110,0.45,"Veut acheter","sec","Vous avez la bouteille : Laoué #4, 204 €."],
+  ["armagnac 1984","arm",110,0.45,"Veut acheter","sec","Vous avez la bouteille : Laoué #26, 151 €."],
+  ["armagnac 1998","arm",90,0.42,"Veut acheter","sec","Vous avez la bouteille : Laoué #59, 126 €."],
+  ["armagnac 2003","arm",70,0.42,"Veut acheter","sec","Vous avez la bouteille : Laoué #95, 122 €."],
+  ["armagnac 1995","arm",110,0.45,"Veut acheter","sec","Cette année a déjà sa propre page sur le site."],
+  ["armagnac 1989","arm",110,0.45,"Veut acheter","sec","Cette année a déjà sa propre page sur le site."],
+  ["armagnac 1979","arm",90,0.44,"Veut acheter","sec","Cette année a déjà sa propre page sur le site."],
+  ["armagnac 1990","arm",140,0.46,"Veut acheter","sec","Anniversaire rond, forte demande cadeau."],
+  ["armagnac 1980","arm",140,0.46,"Veut acheter","sec","Anniversaire rond, forte demande cadeau."],
+  ["armagnac 1970","arm",170,0.48,"Veut acheter","sec","Anniversaire rond, la tranche la plus recherchée."],
+  ["armagnac","arm",33100,0.26,"Se renseigne","test","Énorme volume et clic bon marché, mais la plupart des gens se documentent. À tester en deuxième temps, sur une formulation stricte."],
+  ["meilleur armagnac","arm",1600,0.50,"Compare avant d'acheter","test","Gros volume mais la personne compare encore : elle achète plus tard."],
+  ["armagnac pas cher","arm",210,0.40,"Veut acheter","test","Attire les chasseurs de prix, contraire à votre positionnement."],
+  ["coffret armagnac","arm",260,0.55,"Veut acheter","test","À ouvrir seulement si vous créez une offre coffret : aujourd'hui l'annonce mènerait à une bouteille seule."],
+  ["armagnac darroze","arm",480,0.45,"Cherche une marque précise","test","Concurrent : clic plus cher que sur le vin, et on change rarement d'avis sur un armagnac."],
+  ["delord armagnac","arm",590,0.42,"Cherche une marque précise","test","Même logique."],
 
-// --- compteurs ---
-document.querySelectorAll('[data-count]').forEach(el => {
-  const list = el.closest('.kwbox').querySelector('.kwlist').innerText.trim().split('\n');
-  el.textContent = list.length + ' mots-clés';
-});
+  // ---------- VINS ----------
+  ["vin blanc sec","vin",12100,0.06,"Compare avant d'acheter","prio","Vos trois vins sont des blancs secs. Correspondance parfaite, et 6 centimes le clic."],
+  ["cote de gascogne","vin",6600,0.20,"Se renseigne","prio","Le terme régional central."],
+  ["sauvignon","vin",5400,0.11,"Se renseigne","prio","Vous avez un Sauvignon. Clic très bon marché si on vise le bas de page."],
+  ["vin blanc chardonnay","vin",2900,0.15,"Compare avant d'acheter","prio","Vous avez un Chardonnay Réserve."],
+  ["domaine tariquet","vin",4400,0.16,"Cherche une marque précise","prio","Le plus gros domaine de Gascogne. Clic à 16 centimes : on se place à côté sans jamais le citer."],
+  ["chateau tariquet","vin",4400,0.16,"Cherche une marque précise","prio","Même logique."],
+  ["tariquet vin blanc","vin",3600,0.11,"Cherche une marque précise","prio","Même logique, encore moins cher."],
+  ["vin blanc tariquet","vin",3600,0.11,"Cherche une marque précise","prio","Même logique."],
+  ["vin tariquet","vin",1900,0.13,"Cherche une marque précise","sec","Même logique."],
+  ["chateau de tariquet","vin",4400,0.16,"Cherche une marque précise","sec","Variante d'orthographe."],
+  ["chateau du tariquet","vin",4400,0.16,"Cherche une marque précise","sec","Variante d'orthographe."],
+  ["tariquet sec","vin",140,0.12,"Cherche une marque précise","sec","Précise bien « sec », donc parfaitement aligné avec vos vins."],
+  ["vin côtes de gascogne","vin",590,0.18,"Veut acheter","prio","Intention d'achat sur votre appellation."],
+  ["vin blanc gascogne","vin",480,0.17,"Compare avant d'acheter","prio","Votre appellation, clic bon marché."],
+  ["côtes de gascogne vin blanc","vin",210,0.18,"Compare avant d'acheter","sec","Même recherche, autre ordre des mots."],
+  ["vin blanc de gascogne","vin",170,0.17,"Se renseigne","sec","Même famille."],
+  ["vin blanc du gers","vin",110,0.15,"Se renseigne","sec","Votre département."],
+  ["domaine uby","vin",720,0.17,"Cherche une marque précise","sec","Domaine voisin, clic bon marché."],
+  ["vin uby 4","vin",590,0.17,"Cherche une marque précise","sec","Leur cuvée la plus connue, un blanc sec."],
+  ["uby cote de gascogne","vin",390,0.13,"Compare avant d'acheter","sec","Même logique."],
+  ["domaine de joy","vin",1000,0.17,"Cherche une marque précise","sec","Domaine voisin."],
+  ["domaine joy","vin",1000,0.17,"Cherche une marque précise","sec","Variante."],
+  ["vin blanc joy","vin",480,0.39,"Cherche une marque précise","sec","Clic plus cher, à surveiller."],
+  ["colombelle vin","vin",720,0.23,"Cherche une marque précise","sec","Cuvée de Plaimont, un blanc sec."],
+  ["domaine chiroulet","vin",590,0.20,"Cherche une marque précise","sec","Domaine voisin."],
+  ["pellehaut blanc","vin",320,0.23,"Cherche une marque précise","sec","Domaine voisin."],
+  ["cave de plaimont","vin",140,0.15,"Cherche une marque précise","sec","Grande cave du Sud-Ouest."],
+  ["plaimont vin","vin",140,0.15,"Cherche une marque précise","sec","Variante."],
+  ["cave saint mont","vin",210,0.53,"Se renseigne","test","Clic nettement plus cher que les autres domaines, à tester prudemment."],
 
-// --- checklist ---
-const STEPS = [
-  ["Créer le compte Google Ads", "Devise EUR et fuseau Europe/Paris. Irréversibles."],
-  ["Enregistrer le moyen de paiement", "La CB du client, ou celle de FFY avec refacturation."],
-  ["Créer l'action de conversion Achat", "Valeur dynamique, principale, comptabilisation « chaque conversion », fenêtre 30 jours."],
-  ["Poser le tag via le canal Google & YouTube", "Vérifier qu'un identifiant AW- apparaît bien sur le site après installation."],
-  ["Passer une commande test", "Confirmer que la conversion remonte AVEC son montant, pas seulement en nombre."],
-  ["Charger la liste de négatifs", "En liste partagée au niveau du compte, avant toute diffusion."],
-  ["Créer la campagne et les 4 groupes", "Recherche seule, partenaires et Display désactivés, option de zone « Présence »."],
-  ["Rédiger 2 annonces par groupe", "15 titres, 4 descriptions, conformes loi Évin."],
-  ["Configurer les extensions", "Liens annexes, accroches, extraits de site, prix."],
-  ["Vérifier la mention sanitaire sur les pages d'arrivée", "Sinon Google peut refuser la diffusion sans prévenir."],
-  ["Lancer en Maximiser les clics, plafond 0,60 €", "Budget 35 €/jour."],
-  ["Surveiller les termes de recherche quotidiennement", "Première semaine : c'est là que se gagne la rentabilité du mois 1."]
+  // ---------- ÉCARTÉS ----------
+  ["vin blanc moelleux","vin",8100,0.08,"Compare avant d'acheter","no","Gros volume et clic très bas, mais vos trois vins sont des blancs SECS. Ces visiteurs repartiraient aussitôt."],
+  ["première grive tariquet","vin",5400,0.17,"Cherche une marque précise","no","C'est leur moelleux. Même raison : vous n'en vendez pas."],
+  ["vin blanc demi sec","vin",720,0.22,"Compare avant d'acheter","no","Vous ne vendez pas de demi-sec."],
+  ["cote de gascogne moelleux","vin",390,0.14,"Se renseigne","no","Même raison."],
+  ["acheter du vin","vin",40500,0.74,"Veut acheter","no","74 centimes le clic pour une bouteille à 9 €. Rentabilité impossible, même en carton."],
+  ["vins","vin",8100,0.80,"Compare avant d'acheter","no","Même raison, et beaucoup trop large."],
+  ["achat vin","vin",1300,0.66,"Veut acheter","no","Même raison."],
+  ["vin rouge","vin",12100,0.58,"Se renseigne","no","Vous n'en vendez pas."],
+  ["cotes de gascogne carte","vin",110,0.05,"Se renseigne","no","Cherche une carte de la région, pas du vin."],
+  ["cognac","arm",60500,0.35,"Compare avant d'acheter","no","Autre produit : la personne ne basculera pas sur l'armagnac."],
+  ["whisky","arm",110000,0.45,"Se renseigne","no","Vous n'en vendez pas."],
+  ["champagne","arm",60500,0.72,"Se renseigne","no","Vous n'en vendez pas."],
+  ["alcool en ligne","arm",165000,0.96,"Compare avant d'acheter","no","Beaucoup trop large : le budget part en trois jours."],
+  ["recette pruneaux à l'armagnac","arm",1900,0.05,"Se renseigne","no","Recherche de cuisine : à bloquer absolument."],
+  ["différence cognac armagnac","arm",590,0.10,"Se renseigne","no","La personne se documente, elle n'achète pas."],
+  ["comment boire l'armagnac","arm",320,0.08,"Se renseigne","no","Même logique."]
 ];
-const KEY = "vinifera_plan_compte_ads_v1";
-let state = STEPS.map(() => false);
-try {
-  const s = JSON.parse(localStorage.getItem(KEY) || "null");
-  if (s && Array.isArray(s)) s.forEach((v,i) => { if (i < state.length) state[i] = !!v; });
-} catch(e) {}
 
-const CHECK = '<svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const REC = {prio:["Prioritaire","t-prio"],sec:["Secondaire","t-sec"],
+             test:["À tester plus tard","t-test"],no:["Déconseillé","t-no"]};
+const GAMME = {arm:["Armagnac","g-arm"], vin:["Vin","g-vin"]};
 
-function draw(){
-  document.getElementById('cl').innerHTML = STEPS.map((s,i) => `
-    <div class="item ${state[i]?'on':''}" data-i="${i}">
-      <div class="box">${CHECK}</div>
-      <div><div class="t">${i+1}. ${s[0]}</div><div class="w">${s[1]}</div></div>
-    </div>`).join('');
+const KEY = "vinifera_ads_choix_v2";
+const nf  = new Intl.NumberFormat("fr-FR");
+const eur = n => nf.format(Math.round(n)) + " €";
+const eur2= n => n.toFixed(2).replace(".",",") + " €";
+
+let rows = [], filter = "all", gamme = "all";
+
+function load(){
+  let saved = null;
+  try{ saved = JSON.parse(localStorage.getItem(KEY) || "null"); }catch(e){}
+  const base = DATA.map(d => ({
+    kw:d[0], g:d[1], vol:d[2], cpc:d[3], intent:d[4], rec:d[5], why:d[6],
+    status: d[5]==="no" ? "no" : (d[5]==="test" ? "wait" : "yes"), note:"", custom:false
+  }));
+  if(saved && Array.isArray(saved.rows)){
+    const map = {}; saved.rows.forEach(r => map[r.kw] = r);
+    base.forEach(r => { if(map[r.kw]){ r.status = map[r.kw].status; r.note = map[r.kw].note || ""; } });
+    saved.rows.filter(r => r.custom).forEach(r => base.push({
+      kw:r.kw, g:r.g||"arm", vol:r.vol||0, cpc:r.cpc||0.5, intent:"À estimer", rec:"sec",
+      why:"Ajouté par vos soins", status:r.status||"yes", note:r.note||"", custom:true
+    }));
+  }
+  rows = base;
 }
-document.getElementById('cl').addEventListener('click', e => {
-  const el = e.target.closest('.item'); if(!el) return;
-  const i = +el.dataset.i; state[i] = !state[i];
-  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e) {}
-  draw();
+let savedTimer;
+function save(){
+  try{
+    localStorage.setItem(KEY, JSON.stringify({date:new Date().toISOString(), rows:rows.map(r=>({
+      kw:r.kw, g:r.g, status:r.status, note:r.note, custom:r.custom, vol:r.vol, cpc:r.cpc }))}));
+    const el = document.getElementById("saved");
+    el.classList.add("on"); clearTimeout(savedTimer);
+    savedTimer = setTimeout(()=>el.classList.remove("on"), 1400);
+  }catch(e){}
+}
+
+function render(){
+  const tb = document.getElementById("tb");
+  tb.innerHTML = "";
+  rows.forEach((r,i) => {
+    if(filter !== "all" && r.status !== filter) return;
+    if(gamme !== "all" && r.g !== gamme) return;
+    const tr = document.createElement("tr");
+    if(r.status === "no") tr.className = "out";
+    const rec = REC[r.rec], gm = GAMME[r.g] || GAMME.arm;
+    tr.innerHTML = `
+      <td class="kw">${r.kw}${r.custom?' <span class="tag t-sec">ajouté</span>':''}</td>
+      <td><span class="tag ${gm[1]}">${gm[0]}</span></td>
+      <td class="num">${nf.format(r.vol)}</td>
+      <td class="num">${eur2(r.cpc)}</td>
+      <td class="intent">${r.intent}</td>
+      <td><span class="tag ${rec[1]}">${rec[0]}</span>
+          <div class="intent" style="margin-top:4px;max-width:300px">${r.why}</div></td>
+      <td><div class="seg">
+          <button class="yes ${r.status==="yes"?"on":""}" data-i="${i}" data-s="yes">Je garde</button>
+          <button class="wait ${r.status==="wait"?"on":""}" data-i="${i}" data-s="wait">À voir</button>
+          <button class="no ${r.status==="no"?"on":""}" data-i="${i}" data-s="no">J'écarte</button>
+        </div></td>
+      <td><input class="note" data-i="${i}" value="${(r.note||"").replace(/"/g,"&quot;")}" placeholder="Votre remarque"></td>`;
+    tb.appendChild(tr);
+  });
+  stats();
+}
+function kept(){ return rows.filter(r => r.status === "yes"); }
+function stats(){
+  const k = kept();
+  const vol = k.reduce((s,r) => s + r.vol, 0);
+  const cpc = vol ? k.reduce((s,r) => s + r.vol*r.cpc, 0)/vol : 0;
+  document.getElementById("s-count").textContent = k.length;
+  document.getElementById("s-vol").textContent   = nf.format(vol);
+  document.getElementById("s-cpc").textContent   = cpc ? eur2(cpc) : "—";
+  document.getElementById("s-wait").textContent  = rows.filter(r => r.status === "wait").length;
+}
+
+document.getElementById("tb").addEventListener("click", e => {
+  const b = e.target.closest("button[data-s]"); if(!b) return;
+  rows[+b.dataset.i].status = b.dataset.s; save(); render();
 });
-draw();
+document.getElementById("tb").addEventListener("input", e => {
+  if(!e.target.classList.contains("note")) return;
+  rows[+e.target.dataset.i].note = e.target.value; save();
+});
+document.querySelectorAll(".chip[data-f]").forEach(c => c.addEventListener("click", () => {
+  document.querySelectorAll(".chip[data-f]").forEach(x => x.classList.remove("on"));
+  c.classList.add("on"); filter = c.dataset.f; render();
+}));
+document.querySelectorAll(".chip[data-g]").forEach(c => c.addEventListener("click", () => {
+  document.querySelectorAll(".chip[data-g]").forEach(x => x.classList.remove("on"));
+  c.classList.add("on"); gamme = c.dataset.g; render();
+}));
+document.getElementById("add").addEventListener("click", () => {
+  const v = document.getElementById("newkw").value.trim(); if(!v) return;
+  rows.push({kw:v, g:gamme==="vin"?"vin":"arm", vol:0, cpc:0.5, intent:"À estimer", rec:"sec",
+    why:"Ajouté par vos soins, à chiffrer de notre côté", status:"yes",
+    note:document.getElementById("newnote").value.trim(), custom:true});
+  document.getElementById("newkw").value = ""; document.getElementById("newnote").value = "";
+  save(); render();
+});
+document.getElementById("newkw").addEventListener("keydown", e => {
+  if(e.key === "Enter") document.getElementById("add").click();
+});
+document.getElementById("reset").addEventListener("click", () => {
+  if(!confirm("Effacer tous vos choix et repartir de la proposition initiale ?")) return;
+  try{ localStorage.removeItem(KEY); }catch(e){}
+  load(); render();
+});
+function dl(name, text, type){
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], {type:type}));
+  a.download = name; document.body.appendChild(a); a.click();
+  setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); }, 500);
+}
+document.getElementById("exp").addEventListener("click", () => {
+  dl("vinifera-mots-cles.json", JSON.stringify({
+    date:new Date().toISOString(),
+    retenus:kept().map(r=>({mot:r.kw, gamme:GAMME[r.g][0], volume:r.vol, note:r.note, ajoute:!!r.custom})),
+    ecartes:rows.filter(r=>r.status==="no").map(r=>({mot:r.kw, note:r.note})),
+    en_attente:rows.filter(r=>r.status==="wait").map(r=>r.kw)
+  }, null, 2), "application/json");
+});
+document.getElementById("expcsv").addEventListener("click", () => {
+  const esc = s => '"' + String(s).replace(/"/g,'""') + '"';
+  const head = ["Mot-cle","Gamme","Recherches par mois","Cout du clic","Decision","Commentaire","Ajoute par le client"];
+  const lab = {yes:"Je garde", no:"J'ecarte", wait:"A voir"};
+  const lines = [head.map(esc).join(";")].concat(rows.map(r =>
+    [r.kw, GAMME[r.g][0], r.vol, String(r.cpc).replace(".",","), lab[r.status], r.note||"", r.custom?"oui":""].map(esc).join(";")));
+  dl("vinifera-mots-cles.csv", "﻿" + lines.join("\n"), "text/csv;charset=utf-8");
+});
+document.getElementById("copy").addEventListener("click", async () => {
+  const k = kept();
+  const txt = "Mots-clés retenus (" + k.length + ") :\n" +
+    k.map(r => "- [" + GAMME[r.g][0] + "] " + r.kw + (r.note ? "  [" + r.note + "]" : "")).join("\n") +
+    "\n\nÉcartés :\n" + rows.filter(r=>r.status==="no").map(r=>"- "+r.kw).join("\n");
+  try{ await navigator.clipboard.writeText(txt); alert("Récapitulatif copié."); }
+  catch(e){ prompt("Copiez ce texte :", txt); }
+});
+
+/* ---------------- projection ---------------- */
+const I = {bud:"i-bud", cpc:"i-cpc", cvr:"i-cvr", aov:"i-aov", mrg:"i-mrg"};
+const PRESETS = {
+  arm:{bud:35, cpc:0.62, cvr:1.6, aov:88, mrg:45,
+       hint:"Montant moyen d'une commande. La livraison offerte dès 90 € pousse vers deux bouteilles."},
+  vin:{bud:15, cpc:0.18, cvr:1.0, aov:51, mrg:45,
+       hint:"Un carton de 6 bouteilles. À 9 € la bouteille seule, la campagne ne peut pas être rentable."}
+};
+const RAMP = {bud:[1,1.15,1.40,1.70,2.10,2.50], cpc:[1.05,1.02,1.00,0.97,0.94,0.91],
+              cvr:[0.55,0.70,0.90,1.10,1.25,1.40], aov:[0.90,0.93,0.97,1.02,1.07,1.14]};
+const MOIS = ["Mois 1","Mois 2","Mois 3","Mois 4","Mois 5","Mois 6"];
+let univers = "arm";
+
+function val(k){ return parseFloat(document.getElementById(I[k]).value); }
+function applyPreset(u){
+  const p = PRESETS[u]; univers = u;
+  document.getElementById("i-bud").value = p.bud;
+  document.getElementById("i-cpc").value = p.cpc;
+  document.getElementById("i-cvr").value = p.cvr;
+  document.getElementById("i-aov").value = p.aov;
+  document.getElementById("i-mrg").value = p.mrg;
+  document.getElementById("h-aov").textContent = p.hint;
+  project();
+}
+document.querySelectorAll(".chip[data-u]").forEach(c => c.addEventListener("click", () => {
+  document.querySelectorAll(".chip[data-u]").forEach(x => x.classList.remove("on"));
+  c.classList.add("on"); applyPreset(c.dataset.u);
+}));
+
+function project(){
+  const bud = val("bud"), cpc = val("cpc"), cvr = val("cvr")/100,
+        aov = val("aov"), mrg = val("mrg")/100, jours = 30.4;
+  const mensuel = bud*jours, clics = mensuel/cpc, cmd = clics*cvr,
+        ca = cmd*aov, roas = ca/mensuel, net = ca*mrg - mensuel,
+        cpa = cmd ? mensuel/cmd : 0, seuil = 1/mrg;
+
+  document.getElementById("l-bud").textContent  = eur(bud);
+  document.getElementById("l-mois").textContent = eur(mensuel);
+  document.getElementById("l-cpc").textContent  = eur2(cpc);
+  document.getElementById("l-cvr").textContent  = (cvr*100).toFixed(1).replace(".",",") + " %";
+  document.getElementById("l-ratio").textContent= Math.round(1/cvr);
+  document.getElementById("l-aov").textContent  = eur(aov);
+  document.getElementById("l-mrg").textContent  = Math.round(mrg*100) + " %";
+
+  document.getElementById("k-roas").textContent = roas.toFixed(2).replace(".",",") + " €";
+  document.getElementById("k-clics").textContent= nf.format(Math.round(clics));
+  document.getElementById("k-cmd").textContent  = nf.format(Math.round(cmd));
+  document.getElementById("k-ca").textContent   = eur(ca);
+  document.getElementById("k-cpa").textContent  = eur(cpa);
+  document.getElementById("k-net").textContent  = (net>=0?"+":"") + eur(net);
+
+  const v = document.getElementById("k-verdict"), ok = roas >= seuil;
+  v.textContent = ok ? "Vous gagnez de l'argent" : "Vous en perdez encore";
+  v.className = "verdict " + (ok ? "v-ok" : "v-ko");
+
+  document.getElementById("c-text").innerHTML =
+    "Avec un panier de <b>" + eur(aov) + "</b> et <b>" + Math.round(mrg*100) +
+    " %</b> de marge, il faut encaisser au moins <b>" + seuil.toFixed(2).replace(".",",") +
+    " €</b> pour chaque euro dépensé. Cela suppose que <b>" +
+    (cpc/(aov*mrg)*100).toFixed(2).replace(".",",") +
+    " %</b> des visiteurs achètent, soit environ 1 commande pour " +
+    Math.round(1/(cpc/(aov*mrg))) + " visiteurs. En dessous, chaque euro investi vous coûte de l'argent.";
+
+  const m = []; let cum = 0;
+  for(let i=0;i<6;i++){
+    const b = bud*RAMP.bud[i], c = cpc*RAMP.cpc[i], t = cvr*RAMP.cvr[i], p = aov*RAMP.aov[i];
+    const dep = b*jours, cl = dep/c, cd = cl*t, chiffre = cd*p, marge = chiffre*mrg;
+    cum += marge - dep;
+    m.push({mois:MOIS[i], bud:b, dep:dep, clics:cl, cmd:cd, ca:chiffre,
+            roas:chiffre/dep, marge:marge, cum:cum});
+  }
+  table(m, seuil); chart(m);
+}
+function table(m, seuil){
+  document.getElementById("mtb").innerHTML = m.map(x => `
+    <tr class="${x.roas>=seuil?"win":""}">
+      <td>${x.mois}</td><td>${eur(x.bud)}</td><td>${eur(x.dep)}</td>
+      <td>${nf.format(Math.round(x.clics))}</td><td>${nf.format(Math.round(x.cmd))}</td>
+      <td>${eur(x.ca)}</td><td>${x.roas.toFixed(2).replace(".",",")} €</td>
+      <td style="color:${x.cum>=0?"var(--green)":"var(--red)"};font-weight:600">
+        ${(x.cum>=0?"+":"")+eur(x.cum)}</td></tr>`).join("");
+}
+function chart(m){
+  const W=760,H=300,P={t:20,r:16,b:40,l:70};
+  const iw=W-P.l-P.r, ih=H-P.t-P.b;
+  const vals = m.flatMap(x=>[x.dep,x.marge,x.cum,0]);
+  const max=Math.max(...vals), min=Math.min(...vals);
+  const pad=(max-min)*0.12||100, hi=max+pad, lo=min-pad;
+  const y=v=>P.t+ih-(v-lo)/(hi-lo)*ih, bw=iw/m.length;
+  let s="";
+  for(let i=0;i<=5;i++){
+    const v=lo+(hi-lo)*i/5, yy=y(v);
+    s+=`<line x1="${P.l}" y1="${yy}" x2="${W-P.r}" y2="${yy}" stroke="#E6DFD4" stroke-width="1"/>`;
+    s+=`<text x="${P.l-10}" y="${yy+4}" text-anchor="end" font-size="11" fill="#6B5D4F">${eur(v)}</text>`;
+  }
+  s+=`<line x1="${P.l}" y1="${y(0)}" x2="${W-P.r}" y2="${y(0)}" stroke="#B9AE9F" stroke-width="1.5"/>`;
+  m.forEach((x,i)=>{
+    const cx=P.l+bw*i, w=bw*0.30, gap=bw*0.06;
+    const x1=cx+bw/2-w-gap/2, x2=cx+bw/2+gap/2, y0=y(0), yd=y(x.dep), ym=y(x.marge);
+    s+=`<rect x="${x1}" y="${Math.min(yd,y0)}" width="${w}" height="${Math.abs(y0-yd)}" rx="4" fill="#B0712C" opacity=".85"/>`;
+    s+=`<rect x="${x2}" y="${Math.min(ym,y0)}" width="${w}" height="${Math.abs(y0-ym)}" rx="4" fill="#2F6B4F" opacity=".85"/>`;
+    s+=`<text x="${cx+bw/2}" y="${H-16}" text-anchor="middle" font-size="11.5" fill="#6B5D4F">${x.mois.replace("Mois ","M")}</text>`;
+  });
+  const pts=m.map((x,i)=>[P.l+bw*i+bw/2, y(x.cum)]);
+  s+=`<polyline points="${pts.map(p=>p.join(",")).join(" ")}" fill="none" stroke="#2A2119" stroke-width="2.5" stroke-linejoin="round"/>`;
+  pts.forEach((p,i)=>{
+    s+=`<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="#fff" stroke="#2A2119" stroke-width="2.5"/>`;
+    if(i===5) s+=`<text x="${p[0]-6}" y="${p[1]-14}" text-anchor="end" font-size="12.5" font-weight="700"
+      fill="${m[i].cum>=0?"#2F6B4F":"#A6392A"}">${(m[i].cum>=0?"+":"")+eur(m[i].cum)}</text>`;
+  });
+  document.getElementById("chart").innerHTML = s;
+}
+Object.values(I).forEach(id => document.getElementById(id).addEventListener("input", project));
+document.getElementById("usecpc").addEventListener("click", e => {
+  e.preventDefault();
+  const k = kept().filter(r => r.g === univers), vol = k.reduce((s,r)=>s+r.vol,0);
+  if(!vol){ alert("Retenez d'abord quelques mots-clés sur cette gamme."); return; }
+  const c = k.reduce((s,r)=>s+r.vol*r.cpc,0)/vol;
+  document.getElementById("i-cpc").value = Math.min(1.2, Math.max(0.05, c)).toFixed(2);
+  project();
+  document.getElementById("i-cpc").scrollIntoView({behavior:"smooth", block:"center"});
+});
+
+load(); render(); applyPreset("arm");
 </script>
 </body>
 </html>
