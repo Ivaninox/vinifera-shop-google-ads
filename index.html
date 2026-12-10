@@ -218,31 +218,21 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
   <div class="wrap">
     <div class="sec-head">
       <h2><span class="step">1</span>Les mots-clés</h2>
-      <p>Chaque ligne est une recherche que des gens font réellement sur Google, en France, chaque
-        mois. Notre sélection est déjà cochée : retirez ce qui ne vous parle pas, tranchez les
-        lignes en attente, ajoutez les vôtres en bas. Vos choix sont enregistrés au fur et à mesure
-        dans ce navigateur, et le bouton d'export génère le fichier à nous renvoyer.</p>
+      <p>Les recherches sur lesquelles vos annonces apparaîtront, telles qu'elles seront
+        paramétrées. Ce sont des recherches réellement effectuées sur Google, en France, chaque
+        mois.</p>
     </div>
 
     <div class="strip">
-      <div><div class="k">Mots-clés retenus</div><div class="v" id="s-count">0</div></div>
+      <div><div class="k">Mots-clés ciblés</div><div class="v" id="s-count">0</div></div>
       <div><div class="k">Recherches par mois</div><div class="v" id="s-vol">0</div></div>
       <div><div class="k">Coût moyen d'un clic</div><div class="v" id="s-cpc">0</div></div>
-      <div><div class="k">En attente de votre avis</div><div class="v" id="s-wait">0</div></div>
     </div>
 
     <div class="bar">
       <button class="chip on" data-g="all">Toutes les gammes</button>
       <button class="chip" data-g="arm">Armagnacs</button>
       <button class="chip" data-g="vin">Vins</button>
-      <span class="sep"></span>
-      <button class="chip on" data-f="all">Tous</button>
-      <button class="chip" data-f="wait">En attente</button>
-      <button class="chip" data-f="yes">Retenus</button>
-      <button class="chip" data-f="no">Écartés</button>
-      <span class="spacer"></span>
-      <span class="saved" id="saved">Enregistré</span>
-      <button class="btn" id="reset">Repartir de zéro</button>
     </div>
 
     <div class="tablewrap">
@@ -251,57 +241,37 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
           <tr>
             <th>Mot-clé</th><th>Gamme</th>
             <th class="num">Recherches<br>par mois</th><th class="num">Coût<br>d'un clic</th>
-            <th>Ce que la personne cherche</th><th>Notre recommandation</th>
-            <th>Votre décision</th><th>Votre commentaire</th>
+            <th>Ce que la personne cherche</th><th>Pourquoi nous le ciblons</th>
           </tr>
         </thead>
         <tbody id="tb"></tbody>
       </table>
     </div>
 
-    <div class="addrow">
-      <input id="newkw" placeholder="Ajouter un mot-clé auquel vous pensez, par exemple : armagnac 1975">
-      <input id="newnote" placeholder="Pourquoi ?" style="min-width:200px">
-      <button class="btn primary" id="add">Ajouter</button>
-    </div>
-
-    <div class="bar" style="margin-top:22px">
-      <button class="btn primary" id="exp">Exporter mes choix (fichier à renvoyer)</button>
-      <button class="btn" id="expcsv">Exporter en tableur (CSV)</button>
-      <button class="btn" id="copy">Copier le récapitulatif</button>
-    </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
     <div class="sec-head">
-      <h2><span class="step">2</span>Une décision à prendre sur les vins</h2>
+      <h2><span class="step">2</span>Ce que vos caisses viennent de débloquer</h2>
       <p>Les recherches autour du vin blanc de Gascogne coûtent très peu cher au clic, entre 6 et
-        23 centimes. C'est une vraie opportunité, mais elle ne devient rentable qu'à une condition.</p>
+        23 centimes. Jusqu'à présent elles restaient inexploitables. Vos caisses de 6 et vos
+        coffrets dégustation changent la donne.</p>
     </div>
     <div class="dec">
       <div class="dcard ko">
-        <h3>Si vous vendez à la bouteille</h3>
+        <h3>À la bouteille seule</h3>
         <div class="big">3,7 %</div>
         <p>C'est la part de visiteurs qui devrait acheter pour que la publicité soit rentable sur
           une bouteille à 9 €. Aucun site n'atteint ce niveau. Chaque euro investi vous en coûterait.</p>
       </div>
       <div class="dcard ok">
-        <h3>Si vous proposez un lot de 6 bouteilles</h3>
-        <div class="big">0,65 %</div>
-        <p>À 51 € le lot, il suffit que 6 visiteurs sur 1 000 commandent. C'est un niveau courant,
-          et le volet vin devient alors nettement rentable.</p>
+        <h3>Avec vos caisses de 6, autour de 44 €</h3>
+        <div class="big">0,76 %</div>
+        <p>Il suffit désormais que 8 visiteurs sur 1 000 commandent. C'est un niveau courant, et
+          le volet vin devient rentable.</p>
       </div>
-    </div>
-    <div class="callout">
-      <h3>Concrètement, de quoi s'agit-il</h3>
-      <p>D'une nouvelle fiche produit sur votre boutique, qui vend vos vins existants par six en
-        une seule commande, par exemple 51 € le lot au lieu de 54 € à l'unité. Rien de nouveau à
-        produire, c'est le même vin dans un autre conditionnement de vente. Pourquoi c'est
-        indispensable : une commande à 9 € ne peut pas rembourser les clics publicitaires qui l'ont
-        amenée, une commande à 51 € oui. Pensez aussi au coût d'expédition, le vin est lourd, et
-        c'est lui qui mange la marge.</p>
     </div>
   </div>
 </section>
@@ -323,8 +293,8 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
       <div class="panel">
         <h3>Vos hypothèses</h3>
         <div class="field">
-          <label>Budget par jour <b id="l-bud">35 €</b></label>
-          <input type="range" id="i-bud" min="5" max="150" step="5" value="35">
+          <label>Budget par jour <b id="l-bud">25 €</b></label>
+          <input type="range" id="i-bud" min="5" max="150" step="5" value="25">
           <span class="hint">Soit <b id="l-mois">1 064 €</b> par mois. C'est un plafond : Google
             ne dépensera jamais plus.</span>
         </div>
@@ -404,8 +374,8 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
   <div class="wrap">
     <div class="sec-head">
       <h2><span class="step">4</span>Ce qu'il nous faut de votre côté</h2>
-      <p>L'essentiel est derrière nous. Il reste cinq points, dont quatre bloquent le démarrage.
-        Cochez au fur et à mesure, vos réponses sont enregistrées dans ce navigateur.</p>
+      <p>Vous avez réglé l'essentiel, caisses et coffrets compris. Il ne reste qu'une seule
+        chose.</p>
     </div>
 
     <div class="minihead">Déjà réglé</div>
@@ -414,12 +384,6 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
     <div class="minihead">Ce qu'il reste</div>
     <div class="cl" id="todo"></div>
 
-    <div class="bar" style="margin-top:20px">
-      <button class="btn primary" id="expplan">Exporter le récapitulatif</button>
-      <button class="btn" id="copyplan">Copier pour un mail</button>
-      <span class="spacer"></span>
-      <span class="saved" id="saved2">Enregistré</span>
-    </div>
   </div>
 </section>
 
@@ -427,22 +391,22 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
   <div class="wrap">
     <div class="sec-head">
       <h2><span class="step">5</span>Ce qui se passe ensuite</h2>
-      <p>Le compte à rebours démarre le jour où nous avons les éléments ci-dessus. Avant, nous ne
-        pouvons pas avancer.</p>
+      <p>Nous passons en mode accéléré. Le compte à rebours démarre à la minute où la carte
+        bancaire est enregistrée, et la mise en ligne intervient trois jours plus tard.</p>
     </div>
     <div class="steps">
       <div class="sbox">
         <span class="num">1</span>
-        <h3>Semaine 1</h3>
-        <p>Nous finalisons le compte publicitaire, vérifions que le montant de chaque commande
-          remonte bien, construisons les campagnes, rédigeons les annonces et branchons chacune
-          sur la bonne page de votre boutique.</p>
+        <h3>Jours 1 et 2</h3>
+        <p>Création du compte publicitaire, branchement de la mesure des ventes, et commande test
+          pour confirmer que le montant de chaque achat remonte bien. C'est la seule étape que
+          nous ne pouvons pas raccourcir : sans elle, nous piloterions à l'aveugle.</p>
       </div>
       <div class="sbox">
         <span class="num">2</span>
-        <h3>Semaine 2</h3>
-        <p>Revue finale ensemble : nous vous présentons les campagnes avant qu'elles ne tournent,
-          vous validez, et nous mettons en ligne à budget maîtrisé.</p>
+        <h3>Jour 3</h3>
+        <p>Campagnes construites, annonces rédigées, recherches hors sujet bloquées. Nous vous
+          montrons le tout, vous donnez votre feu vert, et nous mettons en ligne dans la foulée.</p>
       </div>
       <div class="sbox">
         <span class="num">3</span>
@@ -450,6 +414,17 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
         <p>Montée en puissance. Chaque hausse de budget est justifiée par un résultat déjà
           constaté, jamais par une intuition.</p>
       </div>
+    </div>
+
+    <div class="callout">
+      <h3>Ce qu'il faut attendre de la fin décembre</h3>
+      <p>En allant vite, les coffrets peuvent capter quelques jours de recherches cadeau avant la
+        date limite d'expédition. C'est une bonne chose à prendre, mais décembre est le mois où
+        les clics coûtent le plus cher et le compte n'aura encore aucun historique : considérez
+        cette première dépense comme de l'apprentissage payé, pas comme la vraie saison. Le
+        dispositif tournera à plein pour la fête des pères, puis pour novembre prochain. Pensez
+        aussi à afficher sur la boutique la date limite de commande pour une livraison avant
+        Noël : sans elle, nous enverrions du trafic sur une promesse intenable.</p>
     </div>
 
     <div class="sec-head" style="margin:40px 0 0">
@@ -515,251 +490,136 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
 <footer>
   <div class="wrap">
     Flying For You · Les volumes de recherche proviennent de l'outil de planification Google, à
-    confirmer sur le compte publicitaire une fois ouvert. Vos choix restent sur votre ordinateur,
-    rien n'est envoyé automatiquement : pensez à exporter le fichier.
+    confirmer sur le compte publicitaire une fois ouvert.
   </div>
 </footer>
 
 <script>
-// mot-clé, gamme, recherches/mois, coût du clic, intention, reco, pourquoi
+// mot-clé, gamme, recherches/mois, coût du clic, intention, pourquoi
 const DATA = [
   // ---------- ARMAGNACS ----------
-  ["acheter armagnac","arm",880,0.65,"Veut acheter","prio","Le mot-clé central. Intention d'achat directe."],
-  ["achat armagnac","arm",320,0.60,"Veut acheter","prio","Même intention, autre formulation."],
-  ["armagnac en ligne","arm",260,0.58,"Veut acheter","prio","Cherche explicitement une boutique."],
-  ["acheter armagnac en ligne","arm",170,0.62,"Veut acheter","prio","Formulation longue, la plus rentable."],
-  ["armagnac millésimé","arm",1000,0.55,"Compare avant d'acheter","prio","Renvoie vers vos bouteilles de 67 € à 204 €."],
-  ["armagnac année de naissance","arm",720,0.60,"Veut acheter","prio","Cadeau : le prix compte peu."],
-  ["cadeau année de naissance","arm",880,0.75,"Veut acheter","prio","Le meilleur rapport volume / panier."],
-  ["alcool année de naissance","arm",590,0.70,"Veut acheter","prio","Peu de spiritueux millésimés à ce prix : l'armagnac capte bien."],
-  ["bas armagnac","arm",2400,0.45,"Se renseigne","prio","Vos armagnacs sont des Bas-Armagnac : correspondance exacte."],
-  ["armagnac xo","arm",1300,0.50,"Compare avant d'acheter","prio","Votre XO à 58 €."],
-  ["armagnac hors d'âge","arm",880,0.48,"Compare avant d'acheter","prio","Votre Hors d'Âge à 67 €."],
-  ["bouteille armagnac","arm",590,0.45,"Compare avant d'acheter","sec","Bon volume, intention mixte."],
-  ["armagnac prix","arm",720,0.35,"Compare avant d'acheter","sec","Compare les prix : à surveiller."],
-  ["vieil armagnac","arm",390,0.44,"Compare avant d'acheter","sec","Requête d'amateur, panier élevé."],
-  ["armagnac vsop","arm",590,0.45,"Compare avant d'acheter","sec","Votre VSOP à 43 €."],
-  ["blanche d'armagnac","arm",480,0.35,"Se renseigne","sec","Peu de concurrence, clic bon marché."],
-  ["armagnac brut de fût","arm",170,0.42,"Compare avant d'acheter","sec","Correspond à la collection Laoué."],
-  ["armagnac vs","arm",260,0.40,"Compare avant d'acheter","sec","Entrée de gamme à 40 €, marge plus faible."],
-  ["bouteille année de naissance","arm",320,0.65,"Veut acheter","sec","Variante de la recherche cadeau."],
-  ["armagnac 50 ans","arm",260,0.52,"Compare avant d'acheter","sec","Anniversaire rond, panier le plus élevé."],
-  ["armagnac 40 ans","arm",210,0.50,"Compare avant d'acheter","sec","Anniversaire rond."],
-  ["vente armagnac","arm",140,0.55,"Veut acheter","sec","Attire aussi des revendeurs."],
-  ["armagnac 1981","arm",110,0.45,"Veut acheter","sec","Vous avez la bouteille : Laoué #4, 204 €."],
-  ["armagnac 1984","arm",110,0.45,"Veut acheter","sec","Vous avez la bouteille : Laoué #26, 151 €."],
-  ["armagnac 1998","arm",90,0.42,"Veut acheter","sec","Vous avez la bouteille : Laoué #59, 126 €."],
-  ["armagnac 2003","arm",70,0.42,"Veut acheter","sec","Vous avez la bouteille : Laoué #95, 122 €."],
-  ["armagnac 1995","arm",110,0.45,"Veut acheter","sec","Cette année a déjà sa propre page sur le site."],
-  ["armagnac 1989","arm",110,0.45,"Veut acheter","sec","Cette année a déjà sa propre page sur le site."],
-  ["armagnac 1979","arm",90,0.44,"Veut acheter","sec","Cette année a déjà sa propre page sur le site."],
-  ["armagnac 1990","arm",140,0.46,"Veut acheter","sec","Anniversaire rond, forte demande cadeau."],
-  ["armagnac 1980","arm",140,0.46,"Veut acheter","sec","Anniversaire rond, forte demande cadeau."],
-  ["armagnac 1970","arm",170,0.48,"Veut acheter","sec","Anniversaire rond, la tranche la plus recherchée."],
-  ["armagnac","arm",33100,0.26,"Se renseigne","test","Énorme volume et clic bon marché, mais la plupart des gens se documentent. À tester en deuxième temps, sur une formulation stricte."],
-  ["meilleur armagnac","arm",1600,0.50,"Compare avant d'acheter","test","Gros volume mais la personne compare encore : elle achète plus tard."],
-  ["armagnac pas cher","arm",210,0.40,"Veut acheter","test","Attire les chasseurs de prix, contraire à votre positionnement."],
-  ["coffret armagnac","arm",260,0.55,"Veut acheter","test","À ouvrir seulement si vous créez une offre coffret : aujourd'hui l'annonce mènerait à une bouteille seule."],
-  ["armagnac darroze","arm",480,0.45,"Cherche une marque précise","test","Concurrent : clic plus cher que sur le vin, et on change rarement d'avis sur un armagnac."],
-  ["delord armagnac","arm",590,0.42,"Cherche une marque précise","test","Même logique."],
-
+  ["acheter armagnac","arm",880,0.65,"Veut acheter","Le mot-clé central, intention d'achat directe."],
+  ["achat armagnac","arm",320,0.60,"Veut acheter","Même intention, autre formulation."],
+  ["armagnac en ligne","arm",260,0.58,"Veut acheter","Cherche explicitement une boutique."],
+  ["acheter armagnac en ligne","arm",170,0.62,"Veut acheter","Formulation longue, la plus rentable."],
+  ["vente armagnac","arm",140,0.55,"Veut acheter","Attire aussi des revendeurs."],
+  ["bouteille armagnac","arm",590,0.45,"Compare avant d'acheter","Bon volume, intention mixte."],
+  ["armagnac prix","arm",720,0.35,"Compare avant d'acheter","Compare les prix avant de choisir."],
+  ["bas armagnac","arm",2400,0.45,"Se renseigne","Vos armagnacs sont des Bas-Armagnac : correspondance exacte."],
+  ["armagnac millésimé","arm",1000,0.55,"Compare avant d'acheter","Renvoie vers vos millésimes, à partir de 67 €."],
+  ["armagnac année de naissance","arm",720,0.60,"Veut acheter","Intention cadeau, faible sensibilité au prix."],
+  ["cadeau année de naissance","arm",880,0.75,"Veut acheter","Le meilleur rapport volume / panier."],
+  ["alcool année de naissance","arm",590,0.70,"Veut acheter","Peu de spiritueux millésimés à ce prix."],
+  ["bouteille année de naissance","arm",320,0.65,"Veut acheter","Variante de la recherche cadeau."],
+  ["vieil armagnac","arm",390,0.44,"Compare avant d'acheter","Requête d'amateur, panier élevé."],
+  ["armagnac brut de fût","arm",170,0.42,"Compare avant d'acheter","Correspond à la collection Laoué."],
+  ["armagnac 40 ans","arm",210,0.50,"Compare avant d'acheter","Anniversaire rond."],
+  ["armagnac 50 ans","arm",260,0.52,"Compare avant d'acheter","Anniversaire rond, panier le plus élevé."],
+  ["armagnac 1970","arm",170,0.48,"Veut acheter","Millésime disponible."],
+  ["armagnac 1979","arm",90,0.44,"Veut acheter","Cette année a sa propre page sur le site."],
+  ["armagnac 1980","arm",140,0.46,"Veut acheter","Millésime disponible."],
+  ["armagnac 1981","arm",110,0.45,"Veut acheter","Millésime disponible."],
+  ["armagnac 1984","arm",110,0.45,"Veut acheter","Millésime disponible."],
+  ["armagnac 1989","arm",110,0.45,"Veut acheter","Cette année a sa propre page sur le site."],
+  ["armagnac 1990","arm",140,0.46,"Veut acheter","Millésime disponible."],
+  ["armagnac 1995","arm",110,0.45,"Veut acheter","Cette année a sa propre page sur le site."],
+  ["armagnac 1998","arm",90,0.42,"Veut acheter","Millésime disponible."],
+  ["armagnac 2003","arm",70,0.42,"Veut acheter","Millésime disponible."],
+  ["armagnac xo","arm",1300,0.50,"Compare avant d'acheter","Votre XO à 58 €."],
+  ["armagnac hors d'âge","arm",880,0.48,"Compare avant d'acheter","Votre Hors d'Âge à 67 €."],
+  ["armagnac vsop","arm",590,0.45,"Compare avant d'acheter","Votre VSOP à 43 €."],
+  ["armagnac vs","arm",260,0.40,"Compare avant d'acheter","Entrée de gamme à 40 €."],
+  ["blanche d'armagnac","arm",480,0.35,"Se renseigne","Peu de concurrence, clic bon marché."],
+  ["coffret armagnac","arm",260,0.55,"Veut acheter","Vos coffrets Dégustation, de 52 à 79 €."],
+  ["cadeau armagnac","arm",170,0.50,"Veut acheter","Saisonnier : novembre, décembre, fête des pères."],
+  ["coffret spiritueux","arm",720,0.70,"Veut acheter","Clic plus cher, à ouvrir après les autres."],
   // ---------- VINS ----------
-  ["vin blanc sec","vin",12100,0.06,"Compare avant d'acheter","prio","Vos trois vins sont des blancs secs. Correspondance parfaite, et 6 centimes le clic."],
-  ["cote de gascogne","vin",6600,0.20,"Se renseigne","prio","Le terme régional central."],
-  ["sauvignon","vin",5400,0.11,"Se renseigne","prio","Vous avez un Sauvignon. Clic très bon marché si on vise le bas de page."],
-  ["vin blanc chardonnay","vin",2900,0.15,"Compare avant d'acheter","prio","Vous avez un Chardonnay Réserve."],
-  ["domaine tariquet","vin",4400,0.16,"Cherche une marque précise","prio","Le plus gros domaine de Gascogne. Clic à 16 centimes : on se place à côté sans jamais le citer."],
-  ["chateau tariquet","vin",4400,0.16,"Cherche une marque précise","prio","Même logique."],
-  ["tariquet vin blanc","vin",3600,0.11,"Cherche une marque précise","prio","Même logique, encore moins cher."],
-  ["vin blanc tariquet","vin",3600,0.11,"Cherche une marque précise","prio","Même logique."],
-  ["vin tariquet","vin",1900,0.13,"Cherche une marque précise","sec","Même logique."],
-  ["chateau de tariquet","vin",4400,0.16,"Cherche une marque précise","sec","Variante d'orthographe."],
-  ["chateau du tariquet","vin",4400,0.16,"Cherche une marque précise","sec","Variante d'orthographe."],
-  ["tariquet sec","vin",140,0.12,"Cherche une marque précise","sec","Précise bien « sec », donc parfaitement aligné avec vos vins."],
-  ["vin côtes de gascogne","vin",590,0.18,"Veut acheter","prio","Intention d'achat sur votre appellation."],
-  ["vin blanc gascogne","vin",480,0.17,"Compare avant d'acheter","prio","Votre appellation, clic bon marché."],
-  ["côtes de gascogne vin blanc","vin",210,0.18,"Compare avant d'acheter","sec","Même recherche, autre ordre des mots."],
-  ["vin blanc de gascogne","vin",170,0.17,"Se renseigne","sec","Même famille."],
-  ["vin blanc du gers","vin",110,0.15,"Se renseigne","sec","Votre département."],
-  ["domaine uby","vin",720,0.17,"Cherche une marque précise","sec","Domaine voisin, clic bon marché."],
-  ["vin uby 4","vin",590,0.17,"Cherche une marque précise","sec","Leur cuvée la plus connue, un blanc sec."],
-  ["uby cote de gascogne","vin",390,0.13,"Compare avant d'acheter","sec","Même logique."],
-  ["domaine de joy","vin",1000,0.17,"Cherche une marque précise","sec","Domaine voisin."],
-  ["domaine joy","vin",1000,0.17,"Cherche une marque précise","sec","Variante."],
-  ["vin blanc joy","vin",480,0.39,"Cherche une marque précise","sec","Clic plus cher, à surveiller."],
-  ["colombelle vin","vin",720,0.23,"Cherche une marque précise","sec","Cuvée de Plaimont, un blanc sec."],
-  ["domaine chiroulet","vin",590,0.20,"Cherche une marque précise","sec","Domaine voisin."],
-  ["pellehaut blanc","vin",320,0.23,"Cherche une marque précise","sec","Domaine voisin."],
-  ["cave de plaimont","vin",140,0.15,"Cherche une marque précise","sec","Grande cave du Sud-Ouest."],
-  ["plaimont vin","vin",140,0.15,"Cherche une marque précise","sec","Variante."],
-  ["cave saint mont","vin",210,0.53,"Se renseigne","test","Clic nettement plus cher que les autres domaines, à tester prudemment."],
-
-  // ---------- ÉCARTÉS ----------
-  ["vin blanc moelleux","vin",8100,0.08,"Compare avant d'acheter","no","Gros volume et clic très bas, mais vos trois vins sont des blancs SECS. Ces visiteurs repartiraient aussitôt."],
-  ["première grive tariquet","vin",5400,0.17,"Cherche une marque précise","no","C'est leur moelleux. Même raison : vous n'en vendez pas."],
-  ["vin blanc demi sec","vin",720,0.22,"Compare avant d'acheter","no","Vous ne vendez pas de demi-sec."],
-  ["cote de gascogne moelleux","vin",390,0.14,"Se renseigne","no","Même raison."],
-  ["acheter du vin","vin",40500,0.74,"Veut acheter","no","74 centimes le clic pour une bouteille à 9 €. Rentabilité impossible, même en lot de 6."],
-  ["vins","vin",8100,0.80,"Compare avant d'acheter","no","Même raison, et beaucoup trop large."],
-  ["achat vin","vin",1300,0.66,"Veut acheter","no","Même raison."],
-  ["vin rouge","vin",12100,0.58,"Se renseigne","no","Vous n'en vendez pas."],
-  ["cotes de gascogne carte","vin",110,0.05,"Se renseigne","no","Cherche une carte de la région, pas du vin."],
-  ["cognac","arm",60500,0.35,"Compare avant d'acheter","no","Autre produit : la personne ne basculera pas sur l'armagnac."],
-  ["whisky","arm",110000,0.45,"Se renseigne","no","Vous n'en vendez pas."],
-  ["champagne","arm",60500,0.72,"Se renseigne","no","Vous n'en vendez pas."],
-  ["alcool en ligne","arm",165000,0.96,"Compare avant d'acheter","no","Beaucoup trop large : le budget part en trois jours."],
-  ["recette pruneaux à l'armagnac","arm",1900,0.05,"Se renseigne","no","Recherche de cuisine : à bloquer absolument."],
-  ["différence cognac armagnac","arm",590,0.10,"Se renseigne","no","La personne se documente, elle n'achète pas."],
-  ["comment boire l'armagnac","arm",320,0.08,"Se renseigne","no","Même logique."]
+  ["vin blanc sec","vin",12100,0.06,"Compare avant d'acheter","Vos trois vins sont des blancs secs. 6 centimes le clic."],
+  ["cote de gascogne","vin",6600,0.20,"Se renseigne","Le terme régional central."],
+  ["sauvignon","vin",5400,0.11,"Se renseigne","Vous avez un Sauvignon."],
+  ["vin blanc chardonnay","vin",2900,0.15,"Compare avant d'acheter","Vous avez un Chardonnay Réserve."],
+  ["vin côtes de gascogne","vin",590,0.18,"Veut acheter","Intention d'achat sur votre appellation."],
+  ["vin blanc gascogne","vin",480,0.17,"Compare avant d'acheter","Votre appellation, clic bon marché."],
+  ["côtes de gascogne vin blanc","vin",210,0.18,"Compare avant d'acheter","Même recherche, autre ordre des mots."],
+  ["vin blanc de gascogne","vin",170,0.17,"Se renseigne","Même famille."],
+  ["vin blanc du gers","vin",110,0.15,"Se renseigne","Votre département."],
+  ["coffret vin","vin",1600,0.42,"Veut acheter","Vos coffrets et caisses. Fort potentiel cadeau."],
+  ["caisse de vin","vin",880,0.35,"Veut acheter","Correspond à vos caisses de 6."],
+  ["coffret dégustation vin","vin",390,0.45,"Veut acheter","Correspond à votre Caisse Découverte."],
+  ["domaine tariquet","vin",4400,0.16,"Cherche une marque précise","Le plus gros domaine de Gascogne, clic à 16 centimes."],
+  ["chateau tariquet","vin",4400,0.16,"Cherche une marque précise","Même logique."],
+  ["chateau de tariquet","vin",4400,0.16,"Cherche une marque précise","Variante d'orthographe."],
+  ["chateau du tariquet","vin",4400,0.16,"Cherche une marque précise","Variante d'orthographe."],
+  ["tariquet vin blanc","vin",3600,0.11,"Cherche une marque précise","Encore moins cher au clic."],
+  ["vin blanc tariquet","vin",3600,0.11,"Cherche une marque précise","Même logique."],
+  ["vin tariquet","vin",1900,0.13,"Cherche une marque précise","Même logique."],
+  ["tariquet sec","vin",140,0.12,"Cherche une marque précise","Précise « sec », aligné avec vos vins."],
+  ["domaine de joy","vin",1000,0.17,"Cherche une marque précise","Domaine voisin."],
+  ["domaine joy","vin",1000,0.17,"Cherche une marque précise","Variante."],
+  ["domaine uby","vin",720,0.17,"Cherche une marque précise","Domaine voisin."],
+  ["colombelle vin","vin",720,0.23,"Cherche une marque précise","Cuvée de Plaimont, un blanc sec."],
+  ["vin uby 4","vin",590,0.17,"Cherche une marque précise","Leur cuvée la plus connue, un blanc sec."],
+  ["domaine chiroulet","vin",590,0.20,"Cherche une marque précise","Domaine voisin."],
+  ["vin blanc joy","vin",480,0.39,"Cherche une marque précise","Clic plus cher, à surveiller."],
+  ["uby cote de gascogne","vin",390,0.13,"Cherche une marque précise","Même logique."],
+  ["pellehaut blanc","vin",320,0.23,"Cherche une marque précise","Domaine voisin."],
+  ["cave de plaimont","vin",140,0.15,"Cherche une marque précise","Grande cave du Sud-Ouest."],
+  ["plaimont vin","vin",140,0.15,"Cherche une marque précise","Variante."]
 ];
 
-const REC = {prio:["Prioritaire","t-prio"],sec:["Secondaire","t-sec"],
-             test:["À tester plus tard","t-test"],no:["Déconseillé","t-no"]};
 const GAMME = {arm:["Armagnac","g-arm"], vin:["Vin","g-vin"]};
-
-const KEY = "vinifera_ads_choix_v2";
 const nf  = new Intl.NumberFormat("fr-FR");
-const eur = n => nf.format(Math.round(n)) + " €";
 const eur2= n => n.toFixed(2).replace(".",",") + " €";
+const eur = n => nf.format(Math.round(n)) + " €";
 
-let rows = [], filter = "all", gamme = "all";
+let rows = [], gamme = "all";
 
 function load(){
-  let saved = null;
-  try{ saved = JSON.parse(localStorage.getItem(KEY) || "null"); }catch(e){}
-  const base = DATA.map(d => ({
-    kw:d[0], g:d[1], vol:d[2], cpc:d[3], intent:d[4], rec:d[5], why:d[6],
-    status: d[5]==="no" ? "no" : (d[5]==="test" ? "wait" : "yes"), note:"", custom:false
-  }));
-  if(saved && Array.isArray(saved.rows)){
-    const map = {}; saved.rows.forEach(r => map[r.kw] = r);
-    base.forEach(r => { if(map[r.kw]){ r.status = map[r.kw].status; r.note = map[r.kw].note || ""; } });
-    saved.rows.filter(r => r.custom).forEach(r => base.push({
-      kw:r.kw, g:r.g||"arm", vol:r.vol||0, cpc:r.cpc||0.5, intent:"À estimer", rec:"sec",
-      why:"Ajouté par vos soins", status:r.status||"yes", note:r.note||"", custom:true
-    }));
-  }
-  rows = base;
-}
-let savedTimer;
-function save(){
-  try{
-    localStorage.setItem(KEY, JSON.stringify({date:new Date().toISOString(), rows:rows.map(r=>({
-      kw:r.kw, g:r.g, status:r.status, note:r.note, custom:r.custom, vol:r.vol, cpc:r.cpc }))}));
-    const el = document.getElementById("saved");
-    el.classList.add("on"); clearTimeout(savedTimer);
-    savedTimer = setTimeout(()=>el.classList.remove("on"), 1400);
-  }catch(e){}
+  rows = DATA.map(d => ({kw:d[0], g:d[1], vol:d[2], cpc:d[3], intent:d[4], why:d[5]}));
 }
 
 function render(){
   const tb = document.getElementById("tb");
   tb.innerHTML = "";
-  rows.forEach((r,i) => {
-    if(filter !== "all" && r.status !== filter) return;
+  rows.forEach(r => {
     if(gamme !== "all" && r.g !== gamme) return;
+    const gm = GAMME[r.g];
     const tr = document.createElement("tr");
-    if(r.status === "no") tr.className = "out";
-    const rec = REC[r.rec], gm = GAMME[r.g] || GAMME.arm;
     tr.innerHTML = `
-      <td class="kw">${r.kw}${r.custom?' <span class="tag t-sec">ajouté</span>':''}</td>
+      <td class="kw">${r.kw}</td>
       <td><span class="tag ${gm[1]}">${gm[0]}</span></td>
       <td class="num">${nf.format(r.vol)}</td>
       <td class="num">${eur2(r.cpc)}</td>
       <td class="intent">${r.intent}</td>
-      <td><span class="tag ${rec[1]}">${rec[0]}</span>
-          <div class="intent" style="margin-top:4px;max-width:300px">${r.why}</div></td>
-      <td><div class="seg">
-          <button class="yes ${r.status==="yes"?"on":""}" data-i="${i}" data-s="yes">Je garde</button>
-          <button class="wait ${r.status==="wait"?"on":""}" data-i="${i}" data-s="wait">À voir</button>
-          <button class="no ${r.status==="no"?"on":""}" data-i="${i}" data-s="no">J'écarte</button>
-        </div></td>
-      <td><input class="note" data-i="${i}" value="${(r.note||"").replace(/"/g,"&quot;")}" placeholder="Votre remarque"></td>`;
+      <td class="intent" style="max-width:320px">${r.why}</td>`;
     tb.appendChild(tr);
   });
   stats();
 }
-function kept(){ return rows.filter(r => r.status === "yes"); }
+
+function vus(){ return gamme === "all" ? rows : rows.filter(r => r.g === gamme); }
+
 function stats(){
-  const k = kept();
+  const k = vus();
   const vol = k.reduce((s,r) => s + r.vol, 0);
   const cpc = vol ? k.reduce((s,r) => s + r.vol*r.cpc, 0)/vol : 0;
   document.getElementById("s-count").textContent = k.length;
   document.getElementById("s-vol").textContent   = nf.format(vol);
   document.getElementById("s-cpc").textContent   = cpc ? eur2(cpc) : "—";
-  document.getElementById("s-wait").textContent  = rows.filter(r => r.status === "wait").length;
 }
 
-document.getElementById("tb").addEventListener("click", e => {
-  const b = e.target.closest("button[data-s]"); if(!b) return;
-  rows[+b.dataset.i].status = b.dataset.s; save(); render();
-});
-document.getElementById("tb").addEventListener("input", e => {
-  if(!e.target.classList.contains("note")) return;
-  rows[+e.target.dataset.i].note = e.target.value; save();
-});
-document.querySelectorAll(".chip[data-f]").forEach(c => c.addEventListener("click", () => {
-  document.querySelectorAll(".chip[data-f]").forEach(x => x.classList.remove("on"));
-  c.classList.add("on"); filter = c.dataset.f; render();
-}));
 document.querySelectorAll(".chip[data-g]").forEach(c => c.addEventListener("click", () => {
   document.querySelectorAll(".chip[data-g]").forEach(x => x.classList.remove("on"));
   c.classList.add("on"); gamme = c.dataset.g; render();
 }));
-document.getElementById("add").addEventListener("click", () => {
-  const v = document.getElementById("newkw").value.trim(); if(!v) return;
-  rows.push({kw:v, g:gamme==="vin"?"vin":"arm", vol:0, cpc:0.5, intent:"À estimer", rec:"sec",
-    why:"Ajouté par vos soins, à chiffrer de notre côté", status:"yes",
-    note:document.getElementById("newnote").value.trim(), custom:true});
-  document.getElementById("newkw").value = ""; document.getElementById("newnote").value = "";
-  save(); render();
-});
-document.getElementById("newkw").addEventListener("keydown", e => {
-  if(e.key === "Enter") document.getElementById("add").click();
-});
-document.getElementById("reset").addEventListener("click", () => {
-  if(!confirm("Effacer tous vos choix et repartir de la proposition initiale ?")) return;
-  try{ localStorage.removeItem(KEY); }catch(e){}
-  load(); render();
-});
-function dl(name, text, type){
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([text], {type:type}));
-  a.download = name; document.body.appendChild(a); a.click();
-  setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); }, 500);
-}
-document.getElementById("exp").addEventListener("click", () => {
-  dl("vinifera-mots-cles.json", JSON.stringify({
-    date:new Date().toISOString(),
-    retenus:kept().map(r=>({mot:r.kw, gamme:GAMME[r.g][0], volume:r.vol, note:r.note, ajoute:!!r.custom})),
-    ecartes:rows.filter(r=>r.status==="no").map(r=>({mot:r.kw, note:r.note})),
-    en_attente:rows.filter(r=>r.status==="wait").map(r=>r.kw)
-  }, null, 2), "application/json");
-});
-document.getElementById("expcsv").addEventListener("click", () => {
-  const esc = s => '"' + String(s).replace(/"/g,'""') + '"';
-  const head = ["Mot-cle","Gamme","Recherches par mois","Cout du clic","Decision","Commentaire","Ajoute par le client"];
-  const lab = {yes:"Je garde", no:"J'ecarte", wait:"A voir"};
-  const lines = [head.map(esc).join(";")].concat(rows.map(r =>
-    [r.kw, GAMME[r.g][0], r.vol, String(r.cpc).replace(".",","), lab[r.status], r.note||"", r.custom?"oui":""].map(esc).join(";")));
-  dl("vinifera-mots-cles.csv", "﻿" + lines.join("\n"), "text/csv;charset=utf-8");
-});
-document.getElementById("copy").addEventListener("click", async () => {
-  const k = kept();
-  const txt = "Mots-clés retenus (" + k.length + ") :\n" +
-    k.map(r => "- [" + GAMME[r.g][0] + "] " + r.kw + (r.note ? "  [" + r.note + "]" : "")).join("\n") +
-    "\n\nÉcartés :\n" + rows.filter(r=>r.status==="no").map(r=>"- "+r.kw).join("\n");
-  try{ await navigator.clipboard.writeText(txt); alert("Récapitulatif copié."); }
-  catch(e){ prompt("Copiez ce texte :", txt); }
-});
 
 /* ---------------- projection ---------------- */
 const I = {bud:"i-bud", cpc:"i-cpc", cvr:"i-cvr", aov:"i-aov", mrg:"i-mrg"};
 const PRESETS = {
-  arm:{bud:35, cpc:0.62, cvr:1.6, aov:88, mrg:45,
+  arm:{bud:25, cpc:0.62, cvr:1.6, aov:88, mrg:45,
        hint:"Montant moyen d'une commande. La livraison offerte dès 90 € pousse vers deux bouteilles."},
-  vin:{bud:15, cpc:0.18, cvr:1.0, aov:51, mrg:45,
-       hint:"Un lot de 6 bouteilles. À 9 € la bouteille seule, la campagne ne peut pas être rentable."}
+  vin:{bud:15, cpc:0.18, cvr:1.0, aov:44, mrg:45,
+       hint:"Une caisse de 6 bouteilles, autour de 44 €. À 9 € la bouteille seule, la campagne ne peut pas être rentable."}
 };
 const RAMP = {bud:[1,1.15,1.40,1.70,2.10,2.50], cpc:[1.05,1.02,1.00,0.97,0.94,0.91],
               cvr:[0.55,0.70,0.90,1.10,1.25,1.40], aov:[0.90,0.93,0.97,1.02,1.07,1.14]};
@@ -868,8 +728,8 @@ function chart(m){
 Object.values(I).forEach(id => document.getElementById(id).addEventListener("input", project));
 document.getElementById("usecpc").addEventListener("click", e => {
   e.preventDefault();
-  const k = kept().filter(r => r.g === univers), vol = k.reduce((s,r)=>s+r.vol,0);
-  if(!vol){ alert("Retenez d'abord quelques mots-clés sur cette gamme."); return; }
+  const k = rows.filter(r => r.g === univers), vol = k.reduce((s,r)=>s+r.vol,0);
+  if(!vol){ return; }
   const c = k.reduce((s,r)=>s+r.vol*r.cpc,0)/vol;
   document.getElementById("i-cpc").value = Math.min(1.2, Math.max(0.05, c)).toFixed(2);
   project();
@@ -884,25 +744,19 @@ const DONE = [
    "Créés par nos soins sur une adresse dédiée, pour vous éviter de payer une adresse email sur votre domaine. Vous en restez propriétaire."],
   ["Les outils de mesure installés sur la boutique",
    "Il nous reste à vérifier qu'ils remontent bien le montant de chaque commande, et pas seulement le nombre de ventes."],
-  ["Le catalogue de nouveau disponible",
-   "Les 13 produits sont achetables. C'était un prérequis : une annonce qui mène à un produit épuisé est du budget perdu."],
+  ["Le catalogue complet et disponible",
+   "Les 20 produits sont achetables, caisses et coffrets compris. Une annonce qui mène à un produit épuisé est du budget perdu."],
   ["La page des millésimes par année en ligne",
-   "De 1941 à 2016. C'est la page d'arrivée la plus importante du dispositif, et elle existe déjà."]
+   "De 1941 à 2016. C'est la page d'arrivée la plus importante du dispositif, et elle existe déjà."],
+  ["Vos caisses de 6 et vos coffrets dégustation",
+   "Sept nouvelles références mises en ligne. C'est ce qui rend la partie vin rentable, et les coffrets rouvrent les recherches cadeau que nous avions dû écarter."]
 ];
 const TODO = [
   ["Une carte bancaire pour finaliser le compte publicitaire",
-   "C'est le seul point qui empêche d'ouvrir le compte aujourd'hui. Google prélèvera le budget directement dessus, dans la limite du plafond quotidien convenu.", true],
-  ["Un lot de 6 bouteilles vendu comme un seul produit",
-   "Une nouvelle fiche sur votre boutique qui vend vos vins existants par six, par exemple 51 € le lot. Rien de nouveau à produire. C'est ce qui rend la partie vin rentable, comme le montre la section 2.", true],
-  ["La liste de mots-clés tranchée",
-   "Section 1 de cette page : vous gardez, vous écartez, vous ajoutez. C'est ce qui déclenche la construction des campagnes.", true],
-  ["Le budget que vous acceptez d'engager sur trois mois",
-   "Les deux premiers mois sont un investissement, pas un retour. Mieux vaut fixer l'enveloppe maintenant que l'arbitrer sous pression au premier relevé.", true],
-  ["Vos photos produit en haute définition",
-   "Elles servent aux annonces. Les visuels actuels du site ne suffisent pas toujours une fois recadrés aux formats imposés par Google.", false]
+   "C'est le seul point qui empêche d'ouvrir le compte aujourd'hui. Google prélèvera le budget directement dessus, dans la limite du plafond quotidien convenu.", true]
 ];
 
-const KEY2 = "vinifera_checklist_v1";
+const KEY2 = "vinifera_checklist_v2";
 let cstate = TODO.map(() => false);
 try {
   const s = JSON.parse(localStorage.getItem(KEY2) || "null");
@@ -914,9 +768,6 @@ let ctimer;
 function csave(){
   try{
     localStorage.setItem(KEY2, JSON.stringify(cstate));
-    const el = document.getElementById("saved2");
-    el.classList.add("on"); clearTimeout(ctimer);
-    ctimer = setTimeout(()=>el.classList.remove("on"), 1400);
   }catch(e){}
 }
 function cdraw(){
@@ -930,20 +781,6 @@ function cdraw(){
 document.getElementById("todo").addEventListener("click", e => {
   const el = e.target.closest("[data-c]"); if(!el) return;
   cstate[+el.dataset.c] = !cstate[+el.dataset.c]; csave(); cdraw();
-});
-function recapPlan(){
-  const ok = TODO.filter((d,i)=>cstate[i]).map(d=>"- "+d[0]);
-  const ko = TODO.filter((d,i)=>!cstate[i]).map(d=>"- "+d[0]+(d[2]?"  (bloquant)":""));
-  return "Campagne Google Ads Vinifera Shop\nPoint au " + new Date().toLocaleDateString("fr-FR") +
-    "\n\nRÉGLÉ (" + ok.length + "/" + TODO.length + ") :\n" + (ok.join("\n") || "- rien pour l'instant") +
-    "\n\nRESTE À FOURNIR :\n" + (ko.join("\n") || "- rien, tout est prêt");
-}
-document.getElementById("expplan").addEventListener("click", () => {
-  dl("vinifera-points-a-fournir.txt", recapPlan(), "text/plain;charset=utf-8");
-});
-document.getElementById("copyplan").addEventListener("click", async () => {
-  try{ await navigator.clipboard.writeText(recapPlan()); alert("Récapitulatif copié."); }
-  catch(e){ prompt("Copiez ce texte :", recapPlan()); }
 });
 cdraw();
 </script>
